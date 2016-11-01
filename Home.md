@@ -2,7 +2,7 @@ Welcome to the CMPUT404Project wiki!
 
 # License
 
-- [project license]
+- [project license](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/license)
 
 # project requirement
 
@@ -10,7 +10,7 @@ Welcome to the CMPUT404Project wiki!
 
 # introduction
 
-- [Please see the introduction of Bloooog]()
+- [Please see the introduction of Bloooog](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/intro)
 
 # uml
 
@@ -19,7 +19,7 @@ Welcome to the CMPUT404Project wiki!
 
 # database specification
 
-- [see variables that stored in database]()
+- [see variables that stored in database](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/db)
 
 # User Interface, Mockups
 
@@ -32,11 +32,11 @@ Welcome to the CMPUT404Project wiki!
 - [see what we did for part 1]()
 
 # User login page
-- username:
+- username:admin
 - password:
 
 # Admin login page
-- username:
+- username:admin
 - password:
 
 # django REST framework status code
