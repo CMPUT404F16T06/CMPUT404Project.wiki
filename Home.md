@@ -29,7 +29,7 @@ Welcome to the CMPUT404Project wiki!
 
 # part 1 done
 
-- [see what we did for part 1]()
+- [see what we did for part 1](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/part-1-done)
 
 # User login page
 - username:admin
