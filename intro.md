@@ -5,34 +5,34 @@
 - Front-end:
 
   We used 3-tier architecture: Model, Controller, View.
-  
-  When user 
+
+  The fornt-end is one-page website application.
 
 - Back-end:
 
-The REST is builded in the following way:
+  The REST is build in the following way:
 
-Models class in django have 4 models: Author, Post, Comment, Request
+  Models class in django have 4 models: Author, Post, Comment, Request
 
+  The Rest data is served using Django Rest Framework. This framework serves data based in the django urls files. It  basically build a view that returns a json every time we request something to the following URL.
 
-
-The Rest data is served using Django Rest Framework. This framework serves data based in the django urls files. It basically build a view that returns a json every time we request something to the following URL.
-
-In Django Rest Framework, every view (URL) that we build, we need to build also the view, just as it is in Django.
+  In Django Rest Framework, every view (URL) that we build, we need to build also the view, just as it is in Django.
 All the data is JSON FIle (For sending data and receiving also)
 
 
 URLs that are served and their following view classes:
-AuthorListView /socialnet/authors/        List all authors if you are admin 
-AuthorRetrieveView /socialnet/authors/[id]/        List a single author with the ID
-AuthorCreateView /socialnet/authors/create/        create an author. No authentication needed.(POST)
-PostByAuthorListView /socialnet/authors/[id]/posts/    List all authors posts that you can see from author with ID FriendsAuthorView /socialnet/authors/[id]/friends/    List all friends of the author with id in 
-FriendRequestsAuthorView /socialnet/authors/friend_requests/    LIst all your friend requests 
-PostListView /socialnet/posts/            List all posts that you can see
-PostRetrieveView /socialnet/posts/[id]/        List a post with the ID
-PostCreateView /socialnet/posts/create/        Create a post with you as an author
-PostUpdateView /socialnet/posts/[id]/update/    Update a post with the ID    
-PostDestroyView /socialnet/posts/[id]/destroy/    Delete a post with the ID
+    AuthorListView /socialnet/authors/        List all authors if you are admin 
+    AuthorRetrieveView /socialnet/authors/[id]/        List a single author with the ID
+    AuthorCreateView /socialnet/authors/create/        create an author. No authentication needed.(POST)
+    PostByAuthorListView /socialnet/authors/[id]/posts/ 
+                                            List all authors posts that you can see from author with ID
+    FriendsAuthorView /socialnet/authors/[id]/friends/    List all friends of the author with id in 
+    FriendRequestsAuthorView /socialnet/authors/friend_requests/    List all your friend requests 
+    PostListView /socialnet/posts/            List all posts that you can see
+    PostRetrieveView /socialnet/posts/[id]/        List a post with the ID
+    PostCreateView /socialnet/posts/create/        Create a post with you as an author
+    PostUpdateView /socialnet/posts/[id]/update/    Update a post with the ID    
+    PostDestroyView /socialnet/posts/[id]/destroy/    Delete a post with the ID
 
 
 The choosen protocol for Authentication is the BasicAuthentication. It means that everytime we make a request, we need to send the authentication data. This data is a Base64 encryption of username and password.
