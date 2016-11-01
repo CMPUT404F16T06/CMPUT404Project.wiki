@@ -2,23 +2,23 @@
 
 ###We building our project by two part: front-end and back-end. The system is architectures on a REST Based Back-end using Django REST Framework. The front-end uses angularJS with HTML5, Bootstrap and CSS3.
 
-- Front-end:
+#Front-end:
 
   We used 3-tier architecture: Model, Controller, View.
 
   The fornt-end is one-page website application. 
 
   We have the models: 
-  *main
-  *manageinfo
-  *login
-  *signup
-  *myposts
-  *managefriends
+  -main
+  -manageinfo
+  -login
+  -signup
+  -myposts
+  -managefriends
 
  the controller calls 
 
-- Back-end:
+#Back-end:
 
   The REST is build in the following way:
 
