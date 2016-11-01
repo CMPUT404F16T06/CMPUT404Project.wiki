@@ -14,8 +14,8 @@ Welcome to the CMPUT404Project wiki!
 
 # uml
 
-- [uml raw]()
-- [uml image]()
+- [uml-v1 raw](https://github.com/CMPUT404F16T06/CMPUT404Project/blob/master/doc/uml-v1.dia)
+- [uml-v1 image](https://github.com/CMPUT404F16T06/CMPUT404Project/blob/master/doc/uml-v1.png)
 
 # database specification
 
