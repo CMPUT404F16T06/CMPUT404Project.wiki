@@ -94,14 +94,14 @@ AuthenticateSerializer:
 
 In part 1, you could check our project by:
 
-- front-end:
+front-end:
 
     cd client/
     python -m SimpleHTTPServer 3000 in terminal
     localhost:3000
 
 
-- back-end:
+back-end:
 
     cd mysite/
     python manage.py runserver in terminal
