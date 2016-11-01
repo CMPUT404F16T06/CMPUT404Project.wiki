@@ -1,4 +1,6 @@
-### Our project is web-based interconnected & friend-to-friend social networking application. We building our project by two part: front-end and back-end. The system is architectures on a REST Based Back-end using Django REST Framework. The front-end uses angularJS with HTML5, Bootstrap and CSS3.
+#Our project is web-based interconnected & friend-to-friend social networking application. 
+
+###We building our project by two part: front-end and back-end. The system is architectures on a REST Based Back-end using Django REST Framework. The front-end uses angularJS with HTML5, Bootstrap and CSS3.
 
 - Front-end:
 
