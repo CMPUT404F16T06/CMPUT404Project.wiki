@@ -1,0 +1,108 @@
+The system is architectured on a REST Based Backend using Django Rest Framework. The frontend uses angularJS with HTML5, Bootstrap and CSS3.
+
+
+The REST is builded in the following way:
+
+Models class in django have 4 models: Author, Post, Comment, Request
+
+
+
+The Rest data is served using Django Rest Framework. This framework serves data based in the django urls files. It basically build a view that returns a json every time we request something to the following URL.
+
+In Django Rest Framework, every view (URL) that we build, we need to build also the view, just as it is in Django.
+All the data is JSON FIle (For sending data and receiving also)
+
+
+URLs that are served and their following view classes:
+AuthorListView /socialnet/authors/        List all authors if you are admin 
+AuthorRetrieveView /socialnet/authors/[id]/        List a single author with the ID
+AuthorCreateView /socialnet/authors/create/        create an author. No authentication needed.(POST)
+PostByAuthorListView /socialnet/authors/[id]/posts/    List all authors posts that you can see from author with ID FriendsAuthorView /socialnet/authors/[id]/friends/    List all friends of the author with id in 
+FriendRequestsAuthorView /socialnet/authors/friend_requests/    LIst all your friend requests 
+PostListView /socialnet/posts/            List all posts that you can see
+PostRetrieveView /socialnet/posts/[id]/        List a post with the ID
+PostCreateView /socialnet/posts/create/        Create a post with you as an author
+PostUpdateView /socialnet/posts/[id]/update/    Update a post with the ID    
+PostDestroyView /socialnet/posts/[id]/destroy/    Delete a post with the ID
+
+
+The choosen protocol for Authentication is the BasicAuthentication. It means that everytime we make a request, we need to send the authentication data. This data is a Base64 encryption of username and password.
+
+
+For generating the output JSONs in Django Rest Framework we need to create serializers. The following serializers were used:
+PostSerializer:
+    Id
+    Published_date
+    Author
+    Text
+    Public
+    First_name
+    Last_name
+    
+CreatePostSerializer:
+    Id
+    Published_date
+    Text
+    Public
+
+
+FriendDataSerializer:
+    Id
+    First_name
+    Last_name
+    Avatar
+
+
+AuthorSerializer:
+    Id
+    First_name
+    Last_name
+    Github
+    Avatar
+    Friends
+    Email
+
+FriendsAuthorSerializer:
+    Friends    with FriendDataSerializer
+
+
+FriendRequestAuthorSerializer:
+    Friend_requests with FriendDataSerializer
+
+
+FullAuthorSerializer:
+    Id
+    Username
+    Password
+    Email
+    First_name
+    Last_name
+    Github
+    Avatar
+    Date_created
+    Method: update
+    Method: create
+    
+AuthenticateSerializer:
+    username 
+    password 
+    author
+
+
+
+
+Front-end:
+
+cd client/
+run python -m SimpleHTTPServer 3000 in terminal
+go check localhost:3000
+
+
+Back-end:
+
+cd mysite/
+run python manage.py runserver in terminal
+go check 127.0.0.1/8000/socialnet/post
+or 127.0.0.1/8000/socialnet/authors
+
+note: the front-end and back-end cannot use the same port number. 
