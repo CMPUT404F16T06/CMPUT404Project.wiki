@@ -6,7 +6,17 @@
 
   We used 3-tier architecture: Model, Controller, View.
 
-  The fornt-end is one-page website application.
+  The fornt-end is one-page website application. 
+
+  We have the models: 
+  *main
+  *manageinfo
+  *login
+  *signup
+  *myposts
+  *managefriends
+
+ the controller calls 
 
 - Back-end:
 
