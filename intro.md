@@ -92,18 +92,20 @@ AuthenticateSerializer:
     author
 
 
-In part 1, you could check our project through Front-end by:
+In part 1, you could check our project by:
+
+- front-end:
 
     cd client/
     python -m SimpleHTTPServer 3000 in terminal
     localhost:3000
 
 
-Back-end:
+- back-end:
 
-cd mysite/
-run python manage.py runserver in terminal
-go check 127.0.0.1/8000/socialnet/post
-or 127.0.0.1/8000/socialnet/authors
+    cd mysite/
+    python manage.py runserver in terminal
+    127.0.0.1/8000/socialnet/post
+    127.0.0.1/8000/socialnet/authors
 
 note: the front-end and back-end cannot use the same port number. 
