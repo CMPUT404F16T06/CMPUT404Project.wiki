@@ -4,7 +4,6 @@ Our project is web-based interconnected & friend-to-friend social networking app
 
 - Back-end:
 
-
 The REST is builded in the following way:
 
 Models class in django have 4 models: Author, Post, Comment, Request
@@ -93,13 +92,11 @@ AuthenticateSerializer:
     author
 
 
+In part 1, you could check our project through Front-end by:
 
-
-Front-end:
-
-cd client/
-run python -m SimpleHTTPServer 3000 in terminal
-go check localhost:3000
+    cd client/
+    python -m SimpleHTTPServer 3000 in terminal
+    localhost:3000
 
 
 Back-end:
