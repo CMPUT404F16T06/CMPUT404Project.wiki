@@ -220,6 +220,8 @@ Comments:
 
 http://127.0.0.1:8000/socialnet/comments/
 
+It returned a list of comments.
+
 	GET /socialnet/comments/
 
 	HTTP 200 OK
@@ -259,6 +261,8 @@ http://127.0.0.1:8000/socialnet/comments/
 
 http://127.0.0.1:8000/socialnet/comments/3/
 
+It returned the given author_id's comment.
+
 	GET /socialnet/comments/3/
 
 	HTTP 200 OK
@@ -275,6 +279,21 @@ http://127.0.0.1:8000/socialnet/comments/3/
 		    "avatar": null
 		},
 		"text": "I am commenting using rest on the url socialnet/posts/21/comments/create."
+	}
+
+**comments/{post_id}**
+
+http://127.0.0.1:8000/socialnet/comments/18/
+
+	GET /socialnet/comments/18/
+
+	HTTP 404 Not Found
+	Allow: GET, HEAD, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
+
+	{
+		"detail": "Not found."
 	}
 
 
