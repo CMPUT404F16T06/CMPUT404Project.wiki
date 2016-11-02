@@ -5,6 +5,7 @@
 http://127.0.0.1:8000/socialnet/posts/
 
 It returned all the post that public on the server.
+It returned all the posts that visible for this authenticated user???
 
 	GET /socialnet/posts/
 
@@ -128,7 +129,7 @@ It returned the given post_id's post and comment.
 	}
 
 
-It returned all the posts that visible for this authenticated user.
+
 
 
 ### Authors:
@@ -212,6 +213,69 @@ It returned the given author_id's author profile.
         "friends": [],
         "email": "admin@gmail.com"
      }
+
+Comments:
+
+**comments/**
+
+http://127.0.0.1:8000/socialnet/comments/
+
+	GET /socialnet/comments/
+
+	HTTP 200 OK
+	Allow: GET, HEAD, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
+
+	{
+		"count": 2,
+		"next": null,
+		"previous": null,
+		"results": [
+		    {
+		        "id": 3,
+		        "post": 21,
+		        "author": {
+		            "first_name": "",
+		            "last_name": "",
+		            "avatar": null
+		        },
+		        "text": "I am commenting using rest on the url socialnet/posts/21/comments/create."
+		    },
+		    {
+		        "id": 4,
+		        "post": 24,
+		        "author": {
+		            "first_name": "",
+		            "last_name": "",
+		            "avatar": null
+		        },
+		        "text": "Commenting in my own private post."
+		    }
+		]
+	}
+
+**comments/{author_id}**
+
+http://127.0.0.1:8000/socialnet/comments/3/
+
+	GET /socialnet/comments/3/
+
+	HTTP 200 OK
+	Allow: GET, HEAD, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
+
+	{
+		"id": 3,
+		"post": 21,
+		"author": {
+		    "first_name": "",
+		    "last_name": "",
+		    "avatar": null
+		},
+		"text": "I am commenting using rest on the url socialnet/posts/21/comments/create."
+	}
 
 
 
