@@ -1,17 +1,143 @@
 ### Posts:
 
+**/posts**
+
+http://127.0.0.1:8000/socialnet/posts/
+
+It returned all the post that public on the server.
+
+	GET /socialnet/posts/
+
+	HTTP 200 OK
+	Allow: GET, HEAD, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
+
+	{
+		"count": 6,
+		"next": null,
+		"previous": null,
+		"results": [
+		    {
+		        "id": 18,
+		        "published_date": "2016-11-01T13:14:10.164000Z",
+		        "author": 1,
+		        "text": "My name is Admin and im new here. Help me!",
+		        "public": true,
+		        "first_name": "",
+		        "last_name": "",
+		        "comments": []
+		    },
+		    {
+		        "id": 20,
+		        "published_date": "2016-11-01T13:14:46.951000Z",
+		        "author": 1,
+		        "text": "Another public post from me, admin!",
+		        "public": true,
+		        "first_name": "",
+		        "last_name": "",
+		        "comments": []
+		    },
+		    {
+		        "id": 21,
+		        "published_date": "2016-11-01T13:15:50.828000Z",
+		        "author": 2,
+		        "text": "I am new here too. lets send some posts :D",
+		        "public": true,
+		        "first_name": "",
+		        "last_name": "",
+		        "comments": [
+		            {
+		                "id": 3,
+		                "post": 21,
+		                "author": {
+		                    "first_name": "",
+		                    "last_name": "",
+		                    "avatar": null
+		                },
+		                "text": "I am commenting using rest on the url socialnet/posts/21/comments/create."
+		            }
+		        ]
+		    },
+		    {
+		        "id": 23,
+		        "published_date": "2016-11-01T13:16:21.133000Z",
+		        "author": 2,
+		        "text": "This is another of my public posts.",
+		        "public": true,
+		        "first_name": "",
+		        "last_name": "",
+		        "comments": []
+		    },
+		    {
+		        "id": 19,
+		        "published_date": "2016-11-01T13:14:26.465000Z",
+		        "author": 1,
+		        "text": "This is a hidden post from admin :)",
+		        "public": false,
+		        "first_name": "",
+		        "last_name": "",
+		        "comments": []
+		    },
+		    {
+		        "id": 24,
+		        "published_date": "2016-11-01T15:07:38.368000Z",
+		        "author": 1,
+		        "text": "Dilma caiu",
+		        "public": false,
+		        "first_name": "",
+		        "last_name": "",
+		        "comments": [
+		            {
+		                "id": 4,
+		                "post": 24,
+		                "author": {
+		                    "first_name": "",
+		                    "last_name": "",
+		                    "avatar": null
+		                },
+		                "text": "Commenting in my own private post."
+		            }
+		        ]
+		    }
+		]
+	}
+
+**posts/{post_id}**
+
+http://127.0.0.1:8000/socialnet/posts/18/
+
+It returned the given post_id's post and comment.
+
+	GET /socialnet/posts/18/
+
+	HTTP 200 OK
+	Allow: GET, HEAD, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
+
+	{
+		"id": 18,
+		"published_date": "2016-11-01T13:14:10.164000Z",
+		"author": 1,
+		"text": "My name is Admin and im new here. Help me!",
+		"public": true,
+		"first_name": "",
+		"last_name": "",
+		"comments": []
+	}
 
 
+It returned all the posts that visible for this authenticated user.
 
-
-http://127.0.0.1:8000/socialnet/authors/1/
 
 ### Authors:
 
 **/authors**
+
 http://127.0.0.1:8000/socialnet/authors/
 
-
+It returned a list of all the authors on the server.
 
 	GET /socialnet/authors/
 
@@ -65,7 +191,10 @@ http://127.0.0.1:8000/socialnet/authors/
 	}
 
 **/authors/{author_id}**
+
 http://127.0.0.1:8000/socialnet/authors/1
+
+It returned the given author_id's author profile.
 
     GET /socialnet/authors/1/
 
