@@ -6,17 +6,27 @@
 
   We used 3-tier architecture: Model, Controller, View.
 
-  The fornt-end is one-page website application. 
+  The front-end is one-page website application. 
 
-  We have the models: 
-  -main
-  -manageinfo
-  -login
-  -signup
-  -myposts
-  -managefriends
+  The view is base on the index.html, angularjs use ng-view to get each subview when controller call it.
 
- the controller calls 
+  The bootstrap framework allow us to customize the website as our needs.
+
+  It has listed models: main, manageinfo, login, signup, myposts, managefriends
+
+  - HomeController associate with main and manageinfo model, it calls Main interface and manageinfo interface.
+
+  - LoginController associate with login model, it calls login interface.
+  
+  - RegisterController associate with signup model, it calls signup interface.
+
+  - MyPostController associate with myposts model, it calls myposts interface.
+
+  - MyFriendsController associate with managefriends model, it calls manageFriends interface.
+
+  - FriendPostController associate with friendPost model, it calls friendpost interface.
+
+  The view and controller sending each other json files.
 
 #Back-end:
 
@@ -29,83 +39,132 @@
   In Django Rest Framework, every view (URL) that we build, we need to build also the view, just as it is in Django.
 All the data is JSON FIle (For sending data and receiving also)
 
+  **URLs that are served and their following view classes:**
 
-URLs that are served and their following view classes:
-    AuthorListView /socialnet/authors/        List all authors if you are admin 
-    AuthorRetrieveView /socialnet/authors/[id]/        List a single author with the ID
-    AuthorCreateView /socialnet/authors/create/        create an author. No authentication needed.(POST)
-    PostByAuthorListView /socialnet/authors/[id]/posts/ 
+  - AuthorListView /socialnet/authors/        List all authors if you are admin 
+
+  - AuthorRetrieveView /socialnet/authors/[id]/        List a single author with the ID
+
+  - AuthorCreateView /socialnet/authors/create/        create an author. No authentication needed.(POST)
+
+  - PostByAuthorListView /socialnet/authors/[id]/posts/ 
                                             List all authors posts that you can see from author with ID
-    FriendsAuthorView /socialnet/authors/[id]/friends/    List all friends of the author with id in 
-    FriendRequestsAuthorView /socialnet/authors/friend_requests/    List all your friend requests 
-    PostListView /socialnet/posts/            List all posts that you can see
-    PostRetrieveView /socialnet/posts/[id]/        List a post with the ID
-    PostCreateView /socialnet/posts/create/        Create a post with you as an author
-    PostUpdateView /socialnet/posts/[id]/update/    Update a post with the ID    
-    PostDestroyView /socialnet/posts/[id]/destroy/    Delete a post with the ID
+
+  - FriendsAuthorView /socialnet/authors/[id]/friends/    List all friends of the author with id in 
+
+  - FriendRequestsAuthorView /socialnet/authors/friend_requests/    List all your friend requests 
+
+  -  PostListView /socialnet/posts/            List all posts that you can see
+
+  -  PostRetrieveView /socialnet/posts/[id]/        List a post with the ID
+
+  -  PostCreateView /socialnet/posts/create/        Create a post with you as an author
+
+  -  PostUpdateView /socialnet/posts/[id]/update/    Update a post with the ID    
+
+  -  PostDestroyView /socialnet/posts/[id]/destroy/    Delete a post with the ID
 
 
-The choosen protocol for Authentication is the BasicAuthentication. It means that everytime we make a request, we need to send the authentication data. This data is a Base64 encryption of username and password.
+The chosen protocol for Authentication is the BasicAuthentication. It means that everytime we make a request, we need to send the authentication data. This data is a Base64 encryption of username and password.
 
 
-For generating the output JSONs in Django Rest Framework we need to create serializers. The following serializers were used:
-PostSerializer:
-    Id
-    Published_date
-    Author
-    Text
-    Public
-    First_name
-    Last_name
+**For generating the output JSONs in Django Rest Framework we need to create serializers. The following serializers were used:**
+
+**PostSerializer:**
+
+  -  id
+
+  -  published_date
+
+  -  author
+
+  -  text
+
+  -  public
+
+  -  first_name
+
+  -  last_name
     
-CreatePostSerializer:
-    Id
-    Published_date
-    Text
-    Public
+**CreatePostSerializer:**
+
+  -  id
+
+  -  published_date
+
+  -  text
+
+  -  public
 
 
-FriendDataSerializer:
-    Id
-    First_name
-    Last_name
-    Avatar
+**FriendDataSerializer:**
+
+  -  id
+
+  -  first_name
+
+  -  last_name
+
+  -  avatar
 
 
-AuthorSerializer:
-    Id
-    First_name
-    Last_name
-    Github
-    Avatar
-    Friends
-    Email
+**AuthorSerializer:**
 
-FriendsAuthorSerializer:
-    Friends    with FriendDataSerializer
+  -  id
+
+  -  first_name
+
+  -  last_name
+
+  -  github
+
+  -  avatar
+
+  -  friends
+
+  -  email
+
+**FriendsAuthorSerializer:**
+
+  -  friends    with FriendDataSerializer
 
 
-FriendRequestAuthorSerializer:
-    Friend_requests with FriendDataSerializer
+**FriendRequestAuthorSerializer:**
+
+  -  friend_requests with FriendDataSerializer
 
 
-FullAuthorSerializer:
-    Id
-    Username
-    Password
-    Email
-    First_name
-    Last_name
-    Github
-    Avatar
-    Date_created
-    Method: update
-    Method: create
+**FullAuthorSerializer:**
+
+  -  id
+
+  -  username
+
+  -  password
+
+  -  email
+
+  -  first_name
+
+  -  last_name
+
+  -  github
+
+  -  avatar
+
+  -  date_created
+
+  -  method: update
+
+  -  method: create
     
-AuthenticateSerializer:
-    username 
-    password 
-    author
+**AuthenticateSerializer:**
+
+  -  username 
+
+  -  password 
+
+  -  author
 
 ---------------------------------------------------------------------
 
