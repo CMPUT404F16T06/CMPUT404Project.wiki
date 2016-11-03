@@ -1,3 +1,24 @@
+http://www.django-rest-framework.org/topics/documenting-your-api/
+
+/posts/<post_id>
+
+used to get the contents of post
+<post_id> is the id number of the post, and it's required.
+It returns a JSON. The JSON has x,y,z
+
+Here's an example.
+
+GET /posts/18 HTTP/1.1
+Header: Value
+
+200 OK...
+
+JSON
+
+
+
+
+
 ### Posts:
 
 **/posts**
