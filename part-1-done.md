@@ -6,7 +6,7 @@ check out what we did in part 1:
 
   -  As a server admin, images can be hosted on my server.
 
-  -  As an author, posts I create be private to me
+  -  **As an author, posts I create be private to me**
 
   - As an author, posts I create be private to another author
 
@@ -22,7 +22,7 @@ check out what we did in part 1:
 
   -  As an author, posts I make can be in markdown (commonMark is good)
 
-  -  As an author, I want a consistent identity per server
+  -  **As an author, I want a consistent identity per server**
 
   -  **As a server admin, I want to host multiple authors on my server**
 
@@ -30,9 +30,9 @@ check out what we did in part 1:
 
   -  As a server admin, I want to share or not share images with users on other servers.
 
-  -  As an author, I want to pull in my github activity to my “stream”
+  -  As an author, I want to pull in my github activity to my “stream” 
 
-  -  As an author, I want to post posts to my “stream”
+  -  As an author, I want to post posts to my “stream” (partially)
 
   -  **As an author, I want to delete my own posts.**
 
@@ -46,13 +46,13 @@ check out what we did in part 1:
 
   -  As an author, I want to be able to use my web-browser to manage my profile
 
-  -  As an author, I want to be able to use my web-browser to manage/author my posts
+  -  **As an author, I want to be able to use my web-browser to manage/author my posts**
 
   -  **As a server admin, I want to be able add, modify, and remove authors.**
 
   -  **As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server**
 
-  -  As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
+  -  **As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.**
 
   -  **As a server admin, I want a restful interface for most operations**
 
@@ -60,7 +60,7 @@ check out what we did in part 1:
 
   -  **As an author, I want to comment on posts that I can access**
 
-  -  As an author, my server will know about my friends
+  -  **As an author, my server will know about my friends**
 
   -  As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
 
