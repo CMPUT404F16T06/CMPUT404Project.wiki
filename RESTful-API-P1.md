@@ -4,16 +4,20 @@
 - It used to get the content of all the posts that public to you.
 - It returned a JSON.
 - JSON file contains:
-      "count","next","previous","results" 
+  + "count"
+  + "next"
+  + "previous"
+  + "results" 
+
   and in each "results" it contains:
-  * "id"
-  * "published_date"
+   * "id"
+   * "published_date"
   * "author"
   * "text"
   * "public"
   * "first_name"
   * "last_name"
-  *"comments"
+  * "comments"
 
 URL:
 
