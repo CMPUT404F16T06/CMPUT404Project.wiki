@@ -23,12 +23,6 @@ Welcome to the CMPUT404Project wiki!
 
 - [see variables that stored in database](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/db)
 
-# User Interface, Mockups
-
-- [see UI mockups]()
-
-# use case
-
 # part 1 done
 
 - [see what we did for part 1](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/part-1-done)
@@ -50,7 +44,3 @@ Welcome to the CMPUT404Project wiki!
 - [example from Prof.Hindle] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
 - [web service API](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API)
 
-
-# demo video
-
-- [youtube link]()
