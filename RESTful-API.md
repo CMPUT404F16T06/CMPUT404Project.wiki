@@ -20,7 +20,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 - [list of friend requests of yours (/socialnet/authors/friend_requests)]()
 
 ### Authors
-- [(admin only) list of authors (/socialnet/authors] ()
+- [(admin only) list of authors (/socialnet/authors)] ()
 - [list of an single author (/socialnet/authors/[id])]()
 - [create an author (/socialnet/authors/create)]()
 
