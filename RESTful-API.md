@@ -3,7 +3,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 # restful API documentation
 
 ### Posts
-- 1. [list of all posts public to you (socialnet/posts)]()
+1. [list of all posts public to you (socialnet/posts)]()
 2. [list of an single user's post public to you (/socialnet/authors/[id]/posts)]()
 3. [list of an single post (/socialnet/posts/[post_id])]()
 4. [create a post (/socialnet/authors/create)]()
