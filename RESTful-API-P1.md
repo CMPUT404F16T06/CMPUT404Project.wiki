@@ -19,16 +19,13 @@
   * "last_name"
   * "comments"
 
-URL:
-
-- http://127.0.0.1:8000/socialnet/posts/
 
 Method: 
 
     GET
 
 
-Example:
+Example: (http://127.0.0.1:8000/socialnet/posts/)
 
 	GET /socialnet/posts/
 
