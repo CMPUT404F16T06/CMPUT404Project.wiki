@@ -12,6 +12,11 @@ Welcome to the CMPUT404Project wiki!
 
 - [Please see the introduction of Bloooog](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/intro)
 
+# restful API
+
+- [example from Prof.Hindle] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
+- [web service API](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API)
+
 # uml
 
 - [uml-v1 raw](https://github.com/CMPUT404F16T06/CMPUT404Project/blob/master/doc/uml-v1.dia)
@@ -39,8 +44,5 @@ Welcome to the CMPUT404Project wiki!
 
 - [see status code meaning](http://www.django-rest-framework.org/api-guide/status-codes/)
 
-# restful API
 
-- [example from Prof.Hindle] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
-- [web service API](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API)
 
