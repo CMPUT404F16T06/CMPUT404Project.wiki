@@ -1,5 +1,5 @@
  
-**/posts/**
+**/socialnet/posts/**
 
 - It used to get the content of all the posts that public to the current user.
 - It returned a JSON.
@@ -31,6 +31,7 @@ Method:
 Example:
 
 	GET /socialnet/posts/
+
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
