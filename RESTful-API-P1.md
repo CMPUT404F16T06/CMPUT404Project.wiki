@@ -1,9 +1,25 @@
  
 **/posts**
 
-http://127.0.0.1:8000/socialnet/posts/
+- It used to get the content of all the posts that public to you.
+- It returned a JSON.
+- JSON file contains:
+  * "id"
+  * "published_date"
+  * "author"
+  * "text""public": true,
+		        "first_name": "",
+		        "last_name": "",
+		        "comments": []
 
-It used to get the content of all the posts that public to you. 
+URL:
+
+- http://127.0.0.1:8000/socialnet/posts/
+
+Method: 
+
+    GET
+
 
 Example:
 
