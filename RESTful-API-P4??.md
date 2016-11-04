@@ -4,7 +4,13 @@
 - It send these data as a JSON file to the server.
 - Server returned a message.
 - JSON file contains:
-  * "detail"
+  * "username"
+  * "password"
+  * "email"
+  * "first_name"
+  * "last_name"
+  * "github"
+  * "avatar"
  
 
 Method: 
@@ -25,4 +31,7 @@ Example: (http://127.0.0.1:8000/socialnet/authors/create/)
 	{
 		"detail": "Method \"GET\" not allowed."
 	}
+
+After the user fill out the form, and submit, it would return:
+
 
