@@ -1,5 +1,5 @@
  
-**/socialnet/authors/1/posts/**
+**/socialnet/authors/[author_id]/posts/**
 
 - It used to get the content of all the posts of a single user that are public to the current user.
 - It returned a JSON.
