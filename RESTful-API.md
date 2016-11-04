@@ -22,8 +22,8 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 ### Authors
 - [(admin only) list of authors (/socialnet/authors] ()
 - [list of an single author (/socialnet/authors/<id>)]()
-- [create an author (/socialnet/authors/create]()
-- 
+- [create an author (/socialnet/authors/create)]()
+
 
 
  
