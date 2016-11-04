@@ -1,16 +1,22 @@
  
-**/posts**
+**/posts/**
 
 - It used to get the content of all the posts that public to you.
 - It returned a JSON.
 - JSON file contains:
+  + "count"
+  + "next"
+  + "previous"
+  + "results" 
+  and in each "results" it contains:
   * "id"
   * "published_date"
   * "author"
-  * "text""public": true,
-		        "first_name": "",
-		        "last_name": "",
-		        "comments": []
+  * "text"
+  * "public"
+  * "first_name"
+  * "last_name"
+  * "comments"
 
 URL:
 
