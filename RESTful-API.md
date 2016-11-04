@@ -3,26 +3,26 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 # restful API documentation
 
 ### Posts
-- [list of all posts public to you (socialnet/posts)]()
-- [list of an single user's post public to you (/socialnet/authors/[id]/posts)]()
-- [list of an single post (/socialnet/posts/[post_id])]()
-- [create a post (/socialnet/authors/create)]()
-- [Update a post (/socialnet/posts/[post_id]/update)]()
-- [delete a post (/socialnet/posts/[post_id]/destroy)]()
+1. [list of all posts public to you (socialnet/posts)]()
+2. [list of an single user's post public to you (/socialnet/authors/[id]/posts)]()
+3. [list of an single post (/socialnet/posts/[post_id])]()
+4. [create a post (/socialnet/authors/create)]()
+5. [Update a post (/socialnet/posts/[post_id]/update)]()
+6. [delete a post (/socialnet/posts/[post_id]/destroy)]()
 
 ### Comments
-- [list of all comments (/comments)]()
-- [list of one author's comments (/comments/[author_id])]()
-- [list of one post's comments (/comments/[post_id])]()
+1. [list of all comments (/comments)]()
+2. [list of one author's comments (/comments/[author_id])]()
+3. [list of one post's comments (/comments/[post_id])]()
 
 ### Friends
-- [list of all friend for you (socialnet/authors/[id]/friends)]()
-- [list of friend requests of yours (/socialnet/authors/friend_requests)]()
+1. [list of all friend for you (socialnet/authors/[id]/friends)]()
+2. [list of friend requests of yours (/socialnet/authors/friend_requests)]()
 
 ### Authors
-- [(admin only) list of authors (/socialnet/authors)] ()
-- [list of an single author (/socialnet/authors/[id])]()
-- [create an author (/socialnet/authors/create)]()
+1. [(admin only) list of authors (/socialnet/authors)] ()
+2. [list of an single author (/socialnet/authors/[id])]()
+3. [create an author (/socialnet/authors/create)]()
 
 
 
