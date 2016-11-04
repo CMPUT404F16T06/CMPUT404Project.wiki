@@ -27,7 +27,7 @@ Method:
 
 Example: (http://127.0.0.1:8000/socialnet/comments/)
 
-        GET /socialnet/comments/
+    GET /socialnet/comments/
 
 
 	HTTP 200 OK
