@@ -3,7 +3,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 # restful API documentation
 
 ### Posts
-1. [list of all posts public to you (socialnet/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
+1. [list of all posts public to you (/socialnet/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
 2. [list of an single user's post public to you (/socialnet/authors/[author_id]/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
 3. [list of an single post (/socialnet/posts/[post_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P3)
 4. [create a post (/socialnet/authors/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4)
@@ -11,18 +11,18 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 6. [delete a post (/socialnet/posts/[post_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6)
 
 ### Comments
-1. [list of all comments (/comments)]()
-2. [list of one author's comments (/comments/[author_id])]()
-3. [list of one post's comments (/comments/[post_id])]()
+1. [list of all comments (/socialnet/comments/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C1)
+2. [list of one author's comments (/socialnet/comments/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2)
+3. [list of one post's comments (/socialnet/comments/[post_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C3)
 
 ### Friends
-1. [list of all friend for you (socialnet/authors/[id]/friends)]()
-2. [list of friend requests of yours (/socialnet/authors/friend_requests)]()
+1. [list of all friend for you (/socialnet/authors/[author_id]/friends/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F1)
+2. [list of friend requests of yours (/socialnet/authors/friend_requests/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F2)
 
 ### Authors
-1. [(admin only) list of authors (/socialnet/authors)] ()
-2. [list of an single author (/socialnet/authors/[id])]()
-3. [create an author (/socialnet/authors/create)]()
+1. [(admin only) list of authors (/socialnet/authors/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A1)
+2. [list of an single author (/socialnet/authors/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A2)
+3. [create an author (/socialnet/authors/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A3)
 
 
 
