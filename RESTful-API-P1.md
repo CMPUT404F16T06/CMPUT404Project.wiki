@@ -1,7 +1,7 @@
  
 **/posts/**
 
-- It used to get the content of all the posts that public to you.
+- It used to get the content of all the posts that public to the current user.
 - It returned a JSON.
 - JSON file contains:
   + "count"
