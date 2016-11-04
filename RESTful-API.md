@@ -12,8 +12,8 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 
 ### Comments
 - [list of all comments (/comments)]()
-- [list of one author's comments (/comments/<author_id>) ]()
-- [list of one post's comments (/comments/<post_id>) ]()
+- [list of one author's comments (/comments/<author_id>). ]()
+- [list of one post's comments (/comments/<post_id>) .]()
 
 ### Friends
 - [list of all friend for you (socialnet/authors/<id>/friends)]()
