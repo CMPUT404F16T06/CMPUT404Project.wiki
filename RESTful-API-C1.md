@@ -1,6 +1,6 @@
 **/socialnet/comments**
 
-- It used to get a single posts.
+- It used to get all the content of comments on the server.
 - It returned a JSON.
 - JSON file contains:
   + "count"
