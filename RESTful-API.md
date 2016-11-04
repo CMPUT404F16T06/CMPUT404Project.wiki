@@ -1,5 +1,33 @@
 http://www.django-rest-framework.org/topics/documenting-your-api/
 
+# restful API documentation
+
+### Posts
+- [list of all posts public to you (socialnet/posts)]()
+- [list of an single user's post public to you(/socialnet/authors/<id>/posts)]
+- [list of an single post (/socialnet/posts/<post_id>)]
+- [create a post (/socialnet/authors/create)]
+- [Update a post (/socialnet/posts/post_id>/update)]
+- [delete a post (/socialnet/posts/<post_id>/destroy)]
+
+### Comments
+- [list of all comments (/comments)]
+- [list of one author's comments (/comments/<author_id>)]
+- [list of one post's comments (/comments/<post_id>)]
+
+### Friends
+- [list of all friend for you (socialnet/authors/<id>/friends)]
+- [list of friend requests of yours (/socialnet/authors/friend_requests)]
+
+### Authors
+- [(admin only) list of authors (/socialnet/authors] ()
+- [list of an single author (/socialnet/authors/<id>)]()
+- [create an author (/socialnet/authors/create]()
+- 
+
+
+ 
+
 /posts/<post_id>
 
 used to get the contents of post
