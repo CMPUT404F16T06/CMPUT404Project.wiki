@@ -10,8 +10,8 @@
   + "results" 
 
   and in each "results" it contains:
-   * "id"
-   * "published_date"
+  * "id"
+  * "published_date"
   * "author"
   * "text"
   * "public"
@@ -32,8 +32,7 @@ Example:
 
 
 	GET /socialnet/authors/1/posts/
-
-
+  
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
