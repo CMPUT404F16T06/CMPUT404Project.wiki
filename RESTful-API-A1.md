@@ -1,1 +1,82 @@
-..
+ 
+**/socialnet/posts/**
+
+- It used to get the content of all the posts that public to the current user.
+- It returned a JSON.
+- JSON file contains:
+  + "count"
+  + "next"
+  + "previous"
+  + "results" 
+
+  and in each "results" it contains:
+   * "id"
+  * "first_name"
+  * "last_name"
+   * "avatar"
+  * "friends"
+  * "github"
+  * "public"
+  * "email"
+
+
+Method: 
+
+    GET
+
+
+Example: (http://127.0.0.1:8000/socialnet/authors/)
+
+	GET /socialnet/authors/
+
+
+	HTTP 200 OK
+	Allow: GET, HEAD, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
+
+	{
+		"count": 4,
+		"next": null,
+		"previous": null,
+		"results": [
+		    {
+		        "id": 1,
+		        "first_name": "",
+		        "last_name": "",
+		        "github": "github.com/admin",
+		        "avatar": null,
+		        "friends": [],
+		        "email": "admin@gmail.com"
+		    },
+		    {
+		        "id": 2,
+		        "first_name": "",
+		        "last_name": "",
+		        "github": "github.com/user2",
+		        "avatar": null,
+		        "friends": [],
+		        "email": ""
+		    },
+		    {
+		        "id": 3,
+		        "first_name": "Mac",
+		        "last_name": "Donalds",
+		        "github": "user3.com/macdonalds",
+		        "avatar": null,
+		        "friends": [],
+		        "email": "user3@email.com"
+		    },
+		    {
+		        "id": 4,
+		        "first_name": "Burger",
+		        "last_name": "King",
+		        "github": "burgerki",
+		        "avatar": null,
+		        "friends": [],
+		        "email": "user4@email.com"
+		    }
+		]
+	}
+
+
