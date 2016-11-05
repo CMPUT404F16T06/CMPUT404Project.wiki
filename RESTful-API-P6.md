@@ -1,6 +1,6 @@
 **/socialnet/posts/[post_id]/destroy**
 
-- It used to let the user delete their own post.
+- It used to let the author delete their own post.
 - It send a DELETE request to the server.
  
 
