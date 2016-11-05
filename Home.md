@@ -34,11 +34,11 @@ Welcome to the CMPUT404Project wiki!
 
 # User login page
 - username:admin
-- password:
+- password:password123
 
 # Admin login page
 - username:admin
-- password:
+- password:password123
 
 # django REST framework status code
 
