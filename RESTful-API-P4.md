@@ -1,6 +1,6 @@
  **/socialnet/posts/create/**
 
-- It used to make a post for the current user. User need to  fill out text in html form.
+- It used to make a post for the current author. User need to  fill out text in html form.
 - It send these data as a JSON file to the server.
 - Server returned a message.
 - JSON file contains:
