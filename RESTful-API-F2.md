@@ -1,6 +1,6 @@
 **/socialnet/authors/friend_requests/**
 
-- It used to get the list of the current user's friend request.
+- It used to get the list of the current author's friend request.
 - It returned a JSON.
 - JSON file contains:
    * "coount"
