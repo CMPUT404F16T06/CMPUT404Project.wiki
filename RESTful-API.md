@@ -2,6 +2,9 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 
 # restful API documentation
 
+### Authentication
+- [Authentication](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-Auth)
+
 ### Posts
 1. [list of all posts public to you (/socialnet/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
 2. [list of an single user's post public to you (/socialnet/authors/[author_id]/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
@@ -24,8 +27,8 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 3. [create an author (/socialnet/authors/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A3)
 
 
-
- 
+---------------------------------------------------------
+###Joshua's example for doc:
 
 /posts/<post_id>
 
