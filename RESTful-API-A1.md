@@ -1,7 +1,7 @@
  
 **/socialnet/posts/**
 
-- It used to get the content of all the posts that public to the current user.
+- TThis is only for admin. It used to get the list of all the users on the server.
 - It returned a JSON.
 - JSON file contains:
   + "count"
