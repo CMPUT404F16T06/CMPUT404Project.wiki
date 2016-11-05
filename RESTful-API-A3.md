@@ -32,5 +32,5 @@ Example: (http://127.0.0.1:8000/socialnet/authors/create/)
 		"detail": "Method \"GET\" not allowed."
 	}
 
-After the user make the post, it shows:
+After the user fill out the form in html, it shows:
 
