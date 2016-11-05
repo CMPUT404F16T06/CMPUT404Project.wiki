@@ -1,6 +1,6 @@
 **/socialnet/authors/[author_id]/friends/**
 
-- It used to get all the content of friends of the current user.
+- It used to get all the content of friends of the current author.
 - It returned a JSON.
 - JSON file contains:
    * "friends"
