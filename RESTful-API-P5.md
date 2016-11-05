@@ -1,6 +1,6 @@
  **/socialnet/posts/[post_id]/update/**
 
-- It used to let the user edit their own post.
+- It used to let the author edit their own post.
 - It send a JSON file to the server.
 - JSON file contains:
   * "text"
