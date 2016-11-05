@@ -1,6 +1,6 @@
  **/socialnet/auth/**
 
-- It used to test login for user.
+- It used to test login for author.
 - It send username and password to the server.
 - Server returned a JSON file.
 - JSON file contains:
