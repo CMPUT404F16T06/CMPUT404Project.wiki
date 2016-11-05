@@ -1,16 +1,13 @@
- **/socialnet/authors/create/**
+ **/socialnet/posts/create/**
 
-- It used to create an user. User need to  fill out username, password, email, first name, last name, github and avatar in html form.
+- It used to make a post for the current user. User need to  fill out text in html form.
 - It send these data as a JSON file to the server.
 - Server returned a message.
 - JSON file contains:
-  * "username"
-  * "password"
-  * "email"
-  * "first_name"
-  * "last_name"
-  * "github"
-  * "avatar"
+  * "id"
+  * "published_date"
+  * "text"
+  * "public"
  
 
 Method: 
@@ -18,20 +15,51 @@ Method:
     POST
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/create/)
+Example: (http://127.0.0.1:8000/socialnet/posts/create/)
 
-	GET /socialnet/authors/create/
+	
+
+    GET /socialnet/posts/create/
+
+    HTTP 405 Method Not Allowed
+    Allow: POST, OPTIONS
+    Content-Type: application/json
+    Vary: Accept
+
+    {
+        "detail": "Method \"GET\" not allowed."
+    }
 
 
-	HTTP 405 Method Not Allowed
+
+After the user made the post, it would return:
+POST /socialnet/posts/create/
+
+	HTTP 201 Created
 	Allow: POST, OPTIONS
 	Content-Type: application/json
 	Vary: Accept
 
 	{
-		"detail": "Method \"GET\" not allowed."
+		"id": 25,
+		"published_date": "2016-11-05T01:25:42.486629Z",
+		"text": "haha",
+		"public": false
 	}
 
-After the user fill out the form, and submit, it would return:
+       POST /socialnet/posts/create/
+
+	HTTP 201 Created
+	Allow: POST, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
+
+	{
+		"id": 25,
+		"published_date": "2016-11-05T01:25:42.486629Z",
+		"text": "haha",
+		"public": false
+	}
+
 
 
