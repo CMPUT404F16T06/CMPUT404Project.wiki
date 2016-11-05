@@ -1,7 +1,7 @@
  
 **/socialnet/posts/**
 
-- It used to get the content of all the posts that public to the current user.
+- It used to get the content of all the posts that public to the current author.
 - It returned a JSON.
 - JSON file contains:
   + "count"
