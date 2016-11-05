@@ -1,7 +1,7 @@
  
 **/socialnet/posts/**
 
-- TThis is only for admin. It used to get the list of all the users on the server.
+- This is only for admin. It used to get the list of all the authors on the server.
 - It returned a JSON.
 - JSON file contains:
    * "id"
