@@ -1,10 +1,10 @@
-check out what we did in part 1:
+check out what we did in part 1: (the bold sentence means finished)
 
   -  **As an author I want to make posts.**
 
-  -  As an author, posts I create can link to images.
+  -  As an author, posts I create can link to images. (Partially, from back-end)
 
-  -  As a server admin, images can be hosted on my server.
+  -  **As a server admin, images can be hosted on my server.**
 
   -  **As an author, posts I create be private to me**
 
