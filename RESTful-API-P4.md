@@ -6,7 +6,7 @@
 - JSON file contains:
   * "title"
   * "description"
-  * "content_text"
+  * "content_type"
   * "content"
   * "Image"
   * "Visibility"
