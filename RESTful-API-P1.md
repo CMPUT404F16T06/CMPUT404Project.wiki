@@ -28,7 +28,7 @@ Method:
 Example: (http://127.0.0.1:8000/socialnet/posts/)
 
 
-GET /socialnet/posts/
+        GET /socialnet/posts/
 
 
 	HTTP 200 OK
