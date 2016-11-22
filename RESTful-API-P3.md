@@ -3,24 +3,41 @@
 - It used to get a single posts.
 - It returned a JSON.
 - JSON file contains:
-  * "id"
-  * "published_date"
+  + "count"
+  + "next"
+  + "previous"
+  + "results" 
+
+  and in each "results" it contains:
+   * "id"
+   * "published"
+  * "title"
+  * "description"
+  * "content_text"
+  * "content"
+  * "host"
   * "author"
-  * "text"
-  * "public"
+  * "comments"
+  * "visibility"
+  * "image"
+
+ and in each "author" it contains:
+  * "id"
   * "first_name"
   * "last_name"
-  * "comments"
+  * "avatar"
+  * "host"
+  * "github"
 
 Method: 
 
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/posts/18/)
+Example: (http://127.0.0.1:8000/socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed/)
 
-	GET /socialnet/posts/18/
 
+	GET /socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed/
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -28,13 +45,23 @@ Example: (http://127.0.0.1:8000/socialnet/posts/18/)
 	Vary: Accept
 
 	{
-		"id": 18,
-		"published_date": "2016-11-01T13:14:10.164000Z",
-		"author": 1,
-		"text": "My name is Admin and im new here. Help me!",
-		"public": true,
-		"first_name": "",
-		"last_name": "",
-		"comments": []
+		"id": "2f2dc665-6ebe-4fec-8501-789b703322ed",
+		"published": "2016-11-21T05:51:12.735196Z",
+		"title": "Public POst",
+		"description": "test",
+		"content_type": "text/plain",
+		"content": "public post",
+		"host": "http://127.0.0.1:8000/socialnet/",
+		"author": {
+		    "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
+		    "first_name": "",
+		    "last_name": "",
+		    "avatar": "",
+		    "host": "http://127.0.0.1:8000/socialnet/",
+		    "github": "admin"
+		},
+		"comments": [],
+		"visibility": true,
+		"image": ""
 	}
 
