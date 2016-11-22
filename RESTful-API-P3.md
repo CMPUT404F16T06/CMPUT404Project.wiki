@@ -1,6 +1,6 @@
  **/socialnet/posts/[post_id]**
 
-- It used to get a single posts.
+- It used to get a single posts by post id.
 - It returned a JSON.
 - JSON file contains:
   + "count"
