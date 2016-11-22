@@ -1,4 +1,4 @@
-**/socialnet/authors/[author_id]/friends/**
+**/socialnet/authors/[author_id]/network/**
 
 - It used to get all the content of friends of the current author.
 - It returned a JSON.
@@ -10,10 +10,9 @@ Method:
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/1/friends/)
+Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/network/)
 
-	GET /socialnet/authors/1/friends/
-
+	GET /socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/network/
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -23,5 +22,6 @@ Example: (http://127.0.0.1:8000/socialnet/authors/1/friends/)
 	{
 		"friends": []
 	}
+
 
 
