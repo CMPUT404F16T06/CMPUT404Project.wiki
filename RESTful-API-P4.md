@@ -36,7 +36,7 @@ Example: (http://127.0.0.1:8000/socialnet/posts/create/)
 
 After the user made the post, it would return:
 
-        POST /socialnet/posts/create/
+    POST /socialnet/posts/create/
 
 	HTTP 201 Created
 	Allow: POST, OPTIONS
