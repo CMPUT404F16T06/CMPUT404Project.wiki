@@ -1,9 +1,7 @@
 **/socialnet/authors/friend_request/reject/[author_id]**
 
 - It used to reject the friend request with sender's author_id.
-- It returned a JSON.
-- JSON file contains:
-   * "detail"
+- The server would return some message.
 
 
 Method: 
@@ -11,9 +9,9 @@ Method:
     DELETE
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/friend_request/accept/d7eb3e2d-424b-4662-882e-8f412091e69a/)
+Example: (http://127.0.0.1:8000/socialnet/authors/friend_request/reject/ae89f5ec-2502-4244-a579-cee6c83a9c17/)
 
-   GET /socialnet/authors/friend_request/reject/d7eb3e2d-424b-4662-882e-8f412091e69a/
+   GET /socialnet/authors/friend_request/reject/ae89f5ec-2502-4244-a579-cee6c83a9c17/
 
 	HTTP 405 Method Not Allowed
 	Allow: DELETE, OPTIONS
@@ -24,3 +22,11 @@ Example: (http://127.0.0.1:8000/socialnet/authors/friend_request/accept/d7eb3e2d
 		"detail": "Method \"GET\" not allowed."
 	}
 
+after the author delete, it would return:
+
+     DELETE /socialnet/authors/friend_request/reject/ae89f5ec-2502-4244-a579-cee6c83a9c17/
+
+	HTTP 202 Accepted
+	Allow: DELETE, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
