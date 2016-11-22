@@ -1,4 +1,4 @@
-**/socialnet/authors/friend_requests/**
+**/socialnet/authors/friends/friend_requests/**
 
 - It used to get the list of the friend request current author sent, and others to the current author's friend request.
 - It returned a JSON.
