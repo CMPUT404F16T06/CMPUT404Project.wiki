@@ -13,7 +13,7 @@
    * "published"
   * "title"
   * "description"
-  * "content_text"
+  * "content_type"
   * "content"
   * "host"
   * "author"
