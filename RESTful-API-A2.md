@@ -1,7 +1,8 @@
 **/socialnet/authors/[author_id]**
 
 - It used to get the author info with author_id on the server.
-- It's already login, then local cookie has data about info, and use cookie to get the info.
+- If already login, then local cookie has data about info, and use cookie to get the info.
+- If it's not login, then need author to enter username and password to authenticate.
 - It returned a JSON.
 - JSON file contains:
    * "id"
