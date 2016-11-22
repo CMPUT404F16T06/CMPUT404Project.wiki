@@ -1,7 +1,6 @@
-**/socialnet/authors/friend_requests/**
+**/socialnet/authors/friend_request/[author_id]**
 
-- It used to get the list of the friend request current author sent, and others to the current author's friend request.
-- It returned a JSON.
+- It used to get the list of the friend request current author sent with sender's author_id
 - JSON file contains:
    * "detail"
 
@@ -11,7 +10,7 @@ Method:
     POST
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/friend_requests/)
+Example: (http://127.0.0.1:8000/socialnet/authors/friend_request/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/)
 
        GET /socialnet/authors/friend_request/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/
 
