@@ -1,5 +1,10 @@
 Welcome to the CMPUT404Project wiki!
 
+# restful API
+- [web service API](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API)
+
+- [example from Prof.Hindle] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
+
 # License
 
 - [project license](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/license)
@@ -11,11 +16,6 @@ Welcome to the CMPUT404Project wiki!
 # introduction
 
 - [Please see the introduction of Bloooog](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/intro)
-
-# restful API
-
-- [example from Prof.Hindle] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
-- [web service API](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API)
 
 # uml
 
