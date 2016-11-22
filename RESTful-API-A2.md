@@ -1,16 +1,15 @@
- 
-**/socialnet/posts/**
+**/socialnet/authors/[author_id]**
 
-- This is only for admin. It used to get the list of all the authors on the server.
+- It used to get the author info with author_id on the server.
+- It's already login, then local cookie has data about info, and use cookie to get the info.
 - It returned a JSON.
 - JSON file contains:
    * "id"
   * "first_name"
   * "last_name"
    * "avatar"
-  * "friends"
+  * "host"
   * "github"
-  * "email"
 
 
 Method: 
@@ -18,10 +17,9 @@ Method:
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/3/)
+Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/)
 
-	GET /socialnet/authors/3/
-
+     GET /socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -29,12 +27,10 @@ Example: (http://127.0.0.1:8000/socialnet/authors/3/)
 	Vary: Accept
 
 	{
-		"id": 3,
-		"first_name": "Mac",
-		"last_name": "Donalds",
-		"github": "user3.com/macdonalds",
-		"avatar": null,
-		"friends": [],
-		"email": "user3@email.com"
+		"id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
+		"first_name": "",
+		"last_name": "",
+		"avatar": "",
+		"host": "http://127.0.0.1:8000/socialnet/",
+		"github": "admin"
 	}
-
