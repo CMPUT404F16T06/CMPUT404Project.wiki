@@ -1,6 +1,6 @@
 **/socialnet/authors/friend_request/[author_id]**
 
-- It used to get the list of the friend request current author sent with sender's author_id
+- It used to get the list of the friend request current author sent with receiver's author_id
 - The sever return some message
 
 
@@ -22,7 +22,7 @@ Example: (http://127.0.0.1:8000/socialnet/authors/friend_request/ae89f5ec-2502-4
 		"detail": "Method \"GET\" not allowed."
 	}
 
-after post, if there does not have friend request, after accept, it would return:
+if there is already friend request sent to the same author, after post, it would return:
 
     POST /socialnet/authors/friend_request/ae89f5ec-2502-4244-a579-cee6c83a9c17/
 
@@ -31,7 +31,7 @@ after post, if there does not have friend request, after accept, it would return
 	Content-Type: application/json
 	Vary: Accept
 
-after post, if there is a friend request, after accept, it would return:
+if you haven't send the friend request to this person before, after post, it would return:
 
     POST /socialnet/authors/friend_request/ae89f5ec-2502-4244-a579-cee6c83a9c17/
 
