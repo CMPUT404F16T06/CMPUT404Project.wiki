@@ -10,3 +10,11 @@
 
    As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
 4. friends 
+
+   not fully implemented
+
+5. API doc
+
+   API doesn't match specification: for example there is a way to get comments, but no post/id/comments endpoint
+
+   missing ask if 3 friends friend/friend endpoint
