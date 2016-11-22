@@ -11,13 +11,25 @@
 
   and in each "results" it contains:
    * "id"
-   * "published_date"
+   * "published"
+  * "title"
+  * "description"
+  * "content_text"
+  * "content"
+  * "host"
   * "author"
-  * "text"
-  * "public"
+  * "comments"
+  * "visibility"
+  * "image"
+
+and in each "author" it contains:
+  * "id"
   * "first_name"
   * "last_name"
-  * "comments"
+  * "avatar"
+  * "host"
+  * "github"
+
 
 
 Method: 
