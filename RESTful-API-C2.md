@@ -11,7 +11,7 @@ Method:
 
 Example: (http://127.0.0.1:8000/socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/destroy/)
 
-        GET /socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/destroy/
+    GET /socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/destroy/
 
 	HTTP 405 Method Not Allowed
 	Allow: DELETE, OPTIONS
