@@ -22,7 +22,7 @@
   * "visibility"
   * "image"
 
-and in each "author" it contains:
+ and in each "author" it contains:
   * "id"
   * "first_name"
   * "last_name"
