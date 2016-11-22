@@ -22,7 +22,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 1. [list of all friend for you (/socialnet/authors/[author_id]/network/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F1)
 2. [list of friend requests of yours (/socialnet/authors/friend_requests/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F2) ?-
 3. [a single friend's all post (/socialnet/authors/[author_id]/posts/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F3)
-4. [unfollow an author (/socialnet/authors/friends/unfriend/[[id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F4)
+4. [unfollow an author (/socialnet/authors/friends/unfriend/[id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F4)
 5. [follow an author (/socialnet/authors/friend_request/[id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F5)
 6. [(admin only) list of friend request (/socialnet/authors/friends/friend_requests/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F6)
 7. [(admin only) accept friend request (/socialnet/authors/friend_request/accept/[id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F7)
