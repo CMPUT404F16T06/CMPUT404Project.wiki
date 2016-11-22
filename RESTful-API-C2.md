@@ -21,3 +21,12 @@ Example: (http://127.0.0.1:8000/socialnet/comments/c675748c-1d0a-46cc-95b7-145ad
 	{
 		"detail": "Method \"GET\" not allowed."
 	}
+
+after the comment deleted, it would return:
+
+    DELETE /socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/destroy/
+
+	HTTP 204 No Content
+	Allow: DELETE, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
