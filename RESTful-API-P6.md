@@ -9,11 +9,11 @@ Method:
     DELETE
 
 
-Example: (http://127.0.0.1:8000/socialnet/posts/18/destroy/)
+Example: (http://127.0.0.1:8000/socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed//destroy/)
 
 
 
-	GET /socialnet/posts/18/destroy/
+	GET /socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed//destroy/
 
 
 	HTTP 405 Method Not Allowed
