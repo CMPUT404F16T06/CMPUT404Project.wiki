@@ -31,7 +31,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 1. [list of authors (/socialnet/authors/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A1)
 2. [get author info (/socialnet/authors/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A2)
 3. [create an author (/socialnet/authors/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A3)
-4. [update author info (/socialnet/authors/[author_id]/update/](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A4)
+4. [update author info (/socialnet/authors/[author_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A4)
 
 
 ### Authentication
