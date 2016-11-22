@@ -4,10 +4,16 @@
 - It send username and password to the server.
 - Server returned a JSON file.
 - JSON file contains:
+  * "username":
+  * "password"
+  * "author"
+
+  and each "author" contains:
   * "id"
-  * "firstname"
-  * "lastname"
+  * "first_name"
+  * "last_name"
   * "github"
+  * "host"
   * "avatar"
   * "friends"
   * "email"
@@ -18,7 +24,7 @@ Method:
     POST
 
 
-Example: (http://127.0.0.1:8000//socialnet/auth/)
+Example: (http://127.0.0.1:8000/socialnet/auth/)
 
 
     GET /socialnet/auth/
@@ -33,10 +39,10 @@ Example: (http://127.0.0.1:8000//socialnet/auth/)
    }
 
 
-After the user made the post, it would return:
+After the user enter the username and password, it would return:
 
-        POST /socialnet/auth/
-
+     
+	POST /socialnet/auth/
 
 	HTTP 200 OK
 	Allow: POST, OPTIONS
@@ -47,16 +53,17 @@ After the user made the post, it would return:
 		"username": "admin",
 		"password": "password123",
 		"author": {
-		    "id": 1,
+		    "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
 		    "first_name": "",
 		    "last_name": "",
-		    "github": "github.com/admin",
-		    "avatar": null,
+		    "github": "admin",
+		    "host": "http://127.0.0.1:8000/socialnet/",
+		    "avatar": "",
 		    "friends": [],
-		    "email": "admin@gmail.com"
+		    "email": "admin@email.com"
 		}
 	}
-	
+
 
 
 
