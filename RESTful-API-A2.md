@@ -20,7 +20,7 @@ Method:
 
 Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/)
 
-     GET /socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/
+    GET /socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
