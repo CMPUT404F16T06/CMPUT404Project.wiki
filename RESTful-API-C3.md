@@ -3,10 +3,18 @@
 - It used to show the info of a comments for the given comment_id on the server.
 - It returned a JSON.
 - JSON file contains:
-   * "id"
-   * "comment"
-  * "content-type"
+  * "author"
+  * "comment"
+  * "pubdate"
+  * "id"
+  * "content_type"
 
+  and each author contains:
+  * "id"
+  * "host"
+  * "first_name"
+  * "last_name"
+  * "avatar"
 
 Method: 
 
