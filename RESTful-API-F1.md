@@ -10,9 +10,9 @@ Method:
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/network/)
+Example: (http://127.0.0.1:8000/socialnet/authors/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/network/)
 
-	GET /socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/network/
+    GET /socialnet/authors/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/network/
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -20,8 +20,14 @@ Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f4120
 	Vary: Accept
 
 	{
-		"friends": []
+		"friends": [
+		    {
+		        "id": "ae89f5ec-2502-4244-a579-cee6c83a9c17",
+		        "first_name": "Annnny",
+		        "last_name": "P",
+		        "avatar": "",
+		        "host": "http://127.0.0.1:8000/socialnet/authors/ae89f5ec-2502-4244-a579-cee6c83a9c17/",
+		        "github": "zxcn.com"
+		    }
+		]
 	}
-
-
-
