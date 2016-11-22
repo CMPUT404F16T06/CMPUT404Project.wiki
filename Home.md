@@ -3,8 +3,6 @@ Welcome to the CMPUT404Project wiki!
 # RESTful API
 - [web service API](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API)
 
-- [example from Prof.Hindle] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
-
 
 # introduction
 
