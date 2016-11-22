@@ -13,7 +13,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 
 ### Comments
 1. [list of one author's comments (/socialnet/comments/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C1)
-2. [make a new comment (/socialnet/comments/[post_id]/comments/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2)
+2. [make a new comment (/socialnet/posts/[post_id]/comments/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2)
 3. [delete a comment (/social/comments/[comment_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C3)
 
 
