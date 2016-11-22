@@ -22,7 +22,7 @@ Method:
 
 Example: (http://127.0.0.1:8000/socialnet/authors/create/)
 
-     GET /socialnet/authors/create/
+    GET /socialnet/authors/create/
 
 	HTTP 405 Method Not Allowed
 	Allow: POST, OPTIONS
@@ -35,7 +35,7 @@ Example: (http://127.0.0.1:8000/socialnet/authors/create/)
 
 after author fill out the sign up information on the html, it would return:
 
-      POST /socialnet/authors/create/
+    POST /socialnet/authors/create/
 
 	HTTP 201 Created
 	Allow: POST, OPTIONS
