@@ -5,6 +5,14 @@
 - JSON file contains:
    * "friends"
 
+   and in each "friend", it contains:
+   * "id"
+   * "first_name"
+   * "last_name"
+   * "avatar"
+   * "host"
+   * "github"
+
 Method: 
 
     GET
