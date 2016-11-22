@@ -14,10 +14,8 @@
   * "first_name"
   * "last_name"
    * "avatar"
-  * "friends"
+  * "host"
   * "github"
-  * "public"
-  * "email"
 
 
 Method: 
@@ -26,6 +24,7 @@ Method:
 
 
 Example: (http://127.0.0.1:8000/socialnet/authors/)
+
 
 	GET /socialnet/authors/
 
@@ -41,40 +40,36 @@ Example: (http://127.0.0.1:8000/socialnet/authors/)
 		"previous": null,
 		"results": [
 		    {
-		        "id": 1,
+		        "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
 		        "first_name": "",
 		        "last_name": "",
-		        "github": "github.com/admin",
-		        "avatar": null,
-		        "friends": [],
-		        "email": "admin@gmail.com"
+		        "avatar": "",
+		        "host": "http://127.0.0.1:8000/socialnet/",
+		        "github": "admin"
 		    },
 		    {
-		        "id": 2,
-		        "first_name": "",
-		        "last_name": "",
-		        "github": "github.com/user2",
-		        "avatar": null,
-		        "friends": [],
-		        "email": ""
+		        "id": "b84a4212-ad1a-492a-b6d9-dea4a18ed56d",
+		        "first_name": "Ronald",
+		        "last_name": "Mac Donald",
+		        "avatar": "",
+		        "host": "http://127.0.0.1:8000/socialnet/authors/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/",
+		        "github": "donald"
 		    },
 		    {
-		        "id": 3,
-		        "first_name": "Mac",
-		        "last_name": "Donalds",
-		        "github": "user3.com/macdonalds",
-		        "avatar": null,
-		        "friends": [],
-		        "email": "user3@email.com"
+		        "id": "01683fde-7112-49a7-bf8e-2830e980d7ff",
+		        "first_name": "Carls",
+		        "last_name": "Jr",
+		        "avatar": "",
+		        "host": "http://127.0.0.1:8000/socialnet/authors/01683fde-7112-49a7-bf8e-2830e980d7ff/",
+		        "github": "author3"
 		    },
 		    {
-		        "id": 4,
-		        "first_name": "Burger",
-		        "last_name": "King",
-		        "github": "burgerki",
-		        "avatar": null,
-		        "friends": [],
-		        "email": "user4@email.com"
+		        "id": "15a1aded-fc03-44eb-b984-2046b4dbd5b7",
+		        "first_name": "Gustavo",
+		        "last_name": "Santiago",
+		        "avatar": "",
+		        "host": "http://127.0.0.1:8000/socialnet/authors/15a1aded-fc03-44eb-b984-2046b4dbd5b7/",
+		        "github": "shtanaka"
 		    }
 		]
 	}
