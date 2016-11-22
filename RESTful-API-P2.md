@@ -10,26 +10,35 @@
   + "results" 
 
   and in each "results" it contains:
-  * "id"
-  * "published_date"
+   * "id"
+   * "published"
+  * "title"
+  * "description"
+  * "content_text"
+  * "content"
+  * "host"
   * "author"
-  * "text"
-  * "public"
+  * "comments"
+  * "visibility"
+  * "image"
+
+ and in each "author" it contains:
+  * "id"
   * "first_name"
   * "last_name"
-  * "comments"
+  * "avatar"
+  * "host"
+  * "github"
 
 Method: 
 
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/1/posts/)
+Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/posts/)
 
 
-
-	GET /socialnet/authors/1/posts/
-  
+	GET /socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/posts/
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -37,60 +46,69 @@ Example: (http://127.0.0.1:8000/socialnet/authors/1/posts/)
 	Vary: Accept
 
 	{
-		"count": 4,
+		"count": 3,
 		"next": null,
 		"previous": null,
 		"results": [
 		    {
-		        "id": 18,
-		        "published_date": "2016-11-01T13:14:10.164000Z",
-		        "author": 1,
-		        "text": "My name is Admin and im new here. Help me!",
-		        "public": true,
-		        "first_name": "",
-		        "last_name": "",
-		        "comments": []
+		        "id": "05b9d38d-21b6-4cf3-a1c0-8788100ba8a0",
+		        "published": "2016-11-21T05:48:19.322557Z",
+		        "title": "my new post",
+		        "description": "posting",
+		        "content_type": "text/plain",
+		        "content": "test",
+		        "host": "http://127.0.0.1:8000/socialnet/",
+		        "author": {
+		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
+		            "first_name": "",
+		            "last_name": "",
+		            "avatar": "",
+		            "host": "http://127.0.0.1:8000/socialnet/",
+		            "github": "admin"
+		        },
+		        "comments": [],
+		        "visibility": false,
+		        "image": ""
 		    },
 		    {
-		        "id": 19,
-		        "published_date": "2016-11-01T13:14:26.465000Z",
-		        "author": 1,
-		        "text": "This is a hidden post from admin :)",
-		        "public": false,
-		        "first_name": "",
-		        "last_name": "",
-		        "comments": []
+		        "id": "2f2dc665-6ebe-4fec-8501-789b703322ed",
+		        "published": "2016-11-21T05:51:12.735196Z",
+		        "title": "Public POst",
+		        "description": "test",
+		        "content_type": "text/plain",
+		        "content": "public post",
+		        "host": "http://127.0.0.1:8000/socialnet/",
+		        "author": {
+		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
+		            "first_name": "",
+		            "last_name": "",
+		            "avatar": "",
+		            "host": "http://127.0.0.1:8000/socialnet/",
+		            "github": "admin"
+		        },
+		        "comments": [],
+		        "visibility": true,
+		        "image": ""
 		    },
 		    {
-		        "id": 20,
-		        "published_date": "2016-11-01T13:14:46.951000Z",
-		        "author": 1,
-		        "text": "Another public post from me, admin!",
-		        "public": true,
-		        "first_name": "",
-		        "last_name": "",
-		        "comments": []
-		    },
-		    {
-		        "id": 24,
-		        "published_date": "2016-11-01T15:07:38.368000Z",
-		        "author": 1,
-		        "text": "Dilma caiu",
-		        "public": false,
-		        "first_name": "",
-		        "last_name": "",
-		        "comments": [
-		            {
-		                "id": 4,
-		                "post": 24,
-		                "author": {
-		                    "first_name": "",
-		                    "last_name": "",
-		                    "avatar": null
-		                },
-		                "text": "Commenting in my own private post."
-		            }
-		        ]
+		        "id": "13482351-3719-4182-8487-5e85f794c3ef",
+		        "published": "2016-11-21T06:15:04.129777Z",
+		        "title": "I will travel to Japan",
+		        "description": "dogs post",
+		        "content_type": "text/plain",
+		        "content": "It must be a nice place",
+		        "host": "http://127.0.0.1:8000/socialnet/posts/13482351-3719-4182-8487-5e85f794c3ef/",
+		        "author": {
+		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
+		            "first_name": "",
+		            "last_name": "",
+		            "avatar": "",
+		            "host": "http://127.0.0.1:8000/socialnet/",
+		            "github": "admin"
+		        },
+		        "comments": [],
+		        "visibility": true,
+		        "image": ""
 		    }
 		]
 	}
