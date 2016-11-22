@@ -39,8 +39,6 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 ### Django admin page
 - [django admin page(/admin/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-admin-page)
 
-### github activity
-- [get github activity(https://api.github.com/users/[username]/events/)] (https:///github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-github)
 
 
 ---------------------------------------------------------
