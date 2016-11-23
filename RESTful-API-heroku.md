@@ -1,4 +1,4 @@
-### socialnet404.herokuapp.com/socialnet/ 
+### socialnets404.herokuapp.com/socialnet/ 
 
 - The heroku host our project in cloud.
 
