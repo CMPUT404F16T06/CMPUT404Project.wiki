@@ -1,6 +1,6 @@
-The heroku host our project in cloud.
+### socialnet404.herokuapp.com/socialnet/ 
 
-### /socialnet404.herokuapp.com/socialnet/ 
+- The heroku host our project in cloud.
 
-- This is the url to access our project.
+- This is the url to access our project to the main page.
 
