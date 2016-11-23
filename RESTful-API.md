@@ -52,8 +52,6 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 ### Django admin page
 - [django admin page(/admin/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-admin-page)
 
-### heroku 
-- [heroku app main page (socialnets404.herokuapp.com/socialnet/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-heroku)
 
 
 ---------------------------------------------------------
