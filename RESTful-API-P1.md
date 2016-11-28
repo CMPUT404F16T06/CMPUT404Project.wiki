@@ -4,30 +4,29 @@
 - It returned a JSON.
 - JSON file contains:
   + "count"
-  + "next"
-  + "previous"
-  + "results" 
+  + "posts"
 
-  and in each "results" it contains:
-   * "id"
-   * "published"
-  * "title"
-  * "description"
-  * "content_type"
-  * "content"
-  * "host"
-  * "author"
-  * "comments"
-  * "visibility"
-  * "image"
+  and in each "posts", it has:
+  + "id"
+  + "published"
+  + "title"
+  + "description"
+  + "contentType"
+  + "content"
+  + "source"
+  + "origin"
+  + "author"
+  + "comments"
+  + "visibility"
+  + "image"
 
- and in each "author" it contains:
-  * "id"
-  * "first_name"
-  * "last_name"
-  * "avatar"
-  * "host"
-  * "github"
+  and in each "author", it has:
+  + "displayName"
+  + "id"
+  + "host"
+  + "url"
+  + "github"
+
 
 
 Optional parameter:
@@ -53,79 +52,76 @@ Method:
 Example: (http://127.0.0.1:8000/socialnet/posts)
 
 
-    GET /socialnet/posts/
 
+	GET /posts
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
 	Content-Type: application/json
 	Vary: Accept
 
-
 	{
-		"count": 3,
-		"next": null,
-		"previous": null,
-		"results": [
-		    {
-		        "id": "2f2dc665-6ebe-4fec-8501-789b703322ed",
-		        "published": "2016-11-21T05:51:12.735196Z",
-		        "title": "Public POst",
-		        "description": "test",
-		        "content_type": "text/plain",
-		        "content": "public post",
-		        "host": "http://127.0.0.1:8000/socialnet/",
-		        "author": {
-		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		            "first_name": "",
-		            "last_name": "",
-		            "avatar": "",
-		            "host": "http://127.0.0.1:8000/socialnet/",
-		            "github": "admin"
-		        },
-		        "comments": [],
-		        "visibility": true,
-		        "image": ""
+	    "count": 2,
+	    "posts": [
+		{
+		    "id": "20d4a6fb-da69-4359-90a6-44497ae533cc",
+		    "published": "2016-11-27T23:30:44.598751Z",
+		    "title": "I love dogs",
+		    "description": "Dogs are nice",
+		    "contentType": "text/plain",
+		    "content": "I like them",
+		    "source": "http://socialnets404.herokuapp.com/posts/20d4a6fb-da69-4359-90a6-44497ae533cc/",
+		    "origin": "http://socialnets404.herokuapp.com/posts/20d4a6fb-da69-4359-90a6-44497ae533cc/",
+		    "author": {
+		        "displayName": "Administrator",
+		        "id": "c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		        "host": "http://socialnets404.herokuapp.com/",
+		        "url": "http://socialnets404.herokuapp.com/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		        "github": "jiafengwu0301"
 		    },
-		    {
-		        "id": "13482351-3719-4182-8487-5e85f794c3ef",
-		        "published": "2016-11-21T06:15:04.129777Z",
-		        "title": "I will travel to Japan",
-		        "description": "dogs post",
-		        "content_type": "text/plain",
-		        "content": "It must be a nice place",
-		        "host": "http://127.0.0.1:8000/socialnet/posts/13482351-3719-4182-8487-5e85f794c3ef/",
-		        "author": {
-		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		            "first_name": "",
-		            "last_name": "",
-		            "avatar": "",
-		            "host": "http://127.0.0.1:8000/socialnet/",
-		            "github": "admin"
-		        },
-		        "comments": [],
-		        "visibility": true,
-		        "image": ""
+		    "comments": [],
+		    "visibility": "PUBLIC",
+		    "image": ""
+		},
+		{
+		    "id": "e0420969-e020-4bdb-8285-3ea5d0f97878",
+		    "published": "2016-11-28T01:45:29.737511Z",
+		    "title": "first post",
+		    "description": "this is my first post",
+		    "contentType": "text/x-markdown",
+		    "content": "this is my first post",
+		    "source": "http://socialnets404.herokuapp.com/posts/e0420969-e020-4bdb-8285-3ea5d0f97878",
+		    "origin": "http://socialnets404.herokuapp.com/posts/e0420969-e020-4bdb-8285-3ea5d0f97878",
+		    "author": {
+		        "displayName": "iamuser",
+		        "id": "d2325f9c-09de-492a-83a9-409047905e40",
+		        "host": "http://socialnets404.herokuapp.com/",
+		        "url": "http://socialnets404.herokuapp.com/author/d2325f9c-09de-492a-83a9-409047905e40",
+		        "github": "iamuser123@github.com"
 		    },
-		    {
-		        "id": "05b9d38d-21b6-4cf3-a1c0-8788100ba8a0",
-		        "published": "2016-11-21T05:48:19.322557Z",
-		        "title": "my new post",
-		        "description": "posting",
-		        "content_type": "text/plain",
-		        "content": "test",
-		        "host": "http://127.0.0.1:8000/socialnet/",
-		        "author": {
-		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		            "first_name": "",
-		            "last_name": "",
-		            "avatar": "",
-		            "host": "http://127.0.0.1:8000/socialnet/",
-		            "github": "admin"
-		        },
-		        "comments": [],
-		        "visibility": false,
-		        "image": ""
-		    }
-		]
+		    "comments": [
+		        {
+		            "author": {
+		                "displayName": "Jiafeng Wu",
+		                "id": "eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		                "host": "http://socialnets404.herokuapp.com/",
+		                "url": "http://socialnets404.herokuapp.com/author/eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		                "github": "jiafengwu0301"
+		            },
+		            "comment": "blah blah blah",
+		            "pubdate": "2016-11-28T21:21:32.476742Z",
+		            "id": "a94416b4-c6bd-4dac-8fc2-fbf8886c9396",
+		            "contentType": "text/plain",
+		            "post": "http://socialnets404.herokuapp.com/posts/e0420969-e020-4bdb-8285-3ea5d0f97878"
+		        }
+		    ],
+		    "visibility": "PUBLIC",
+		    "image": ""
+		}
+	    ],
+	    "next": null,
+	    "query": "posts",
+	    "size": 100,
+	    "previous": null
 	}
+
