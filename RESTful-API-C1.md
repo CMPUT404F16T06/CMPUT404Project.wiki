@@ -1,4 +1,4 @@
-**/socialnet/posts/[post_id]/comments/create/**
+**/posts/[post_id]/comments/create/**
 
 - It used to make a new comments for the given post_id on the server.
 - It returned a JSON.
