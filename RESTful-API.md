@@ -51,7 +51,8 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 
 ### node
 1. [list of nodes (/nodes)] ((https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-N1)
-2. [create a node (/nodes/create/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-N2)
+2. [create a node (/nodes/create)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-N2)
+3. [delete a node (/nodes/destroy/[node_id]) (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-N3)
 
 ### Authentication
 - [Authentication(/auth/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-Auth)
