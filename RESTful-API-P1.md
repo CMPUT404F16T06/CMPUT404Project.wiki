@@ -29,7 +29,8 @@
   * "host"
   * "github"
 
-optional parameter:
+
+Optional parameter:
 
    * ?page={integer}
 
