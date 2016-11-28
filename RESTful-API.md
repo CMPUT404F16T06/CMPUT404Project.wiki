@@ -16,34 +16,38 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 # restful API documentation
 
 ### Posts
-1. [list of all posts public to you (/socialnet/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
-2. [list of an single user's post public to you (/socialnet/authors/[author_id]/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
-3. [list of an single post (/socialnet/posts/[post_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P3)
-4. [create a post (/socialnet/posts/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4)
-5. [Edit a post (/socialnet/posts/[post_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P5)
-6. [delete a post (/socialnet/posts/[post_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6)
+1. [list of all posts public to you (/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
+2. [list of an single user's post public to you (/authors/[author_id]/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
+3. [list of an single post (/posts/[post_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P3)
+4. [create a post (/posts/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4)
+5. [Edit a post (/posts/[post_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P5)
+6. [delete a post (/posts/[post_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6)
 
 
 ### Comments
-1. [make a new comment (/socialnet/posts/[post_id]/comments/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C1)
-2. [delete a comment (/social/comments/[comment_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2)
-3. [info of a comment (/socialnet/comments/[commnet_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C3)
+1. [make a new comment (/posts/[post_id]/comments/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C1)
+2. [delete a comment (/comments/[comment_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2)
+3. [info of a comment (/comments/[commnet_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C3)
 
 
 ### Friends
 1. [list of all friend for you (/socialnet/authors/[author_id]/network/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F1)
 2. [list of friend requests of yours (/socialnet/authors/friend_requests/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F2)
 3. [a single friend's all post (/socialnet/authors/[author_id]/posts/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F3)
-4. [remove an author (/socialnet/authors/friends/unfriend/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F4)
-5. [send friend request (/socialnet/authors/friend_request/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F5)
+4. [to unfriend (/friends/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F4)
+5. [send friend request (/friend_request/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F5)
 6. [accept friend request (/socialnet/authors/friend_request/accept/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F6)
 7. [reject friend request (/socialnet/authors/friend_request/reject/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F7)
+8. [a reponse if friends or not (/friends/<authorid>)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F8)
+9. [ask if 2 authors are friends (/friends/<authorid1>/<authorid2>)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F9)
+10. [ask a service if anyone in the list is a friend (/friends/<authorid>)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F10)
+
 
 ### Authors
 1. [list of authors (/socialnet/authors/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A1)
-2. [get author info (/socialnet/authors/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A2)
+2. [get author info (/authors/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A2)
 3. [create an author (/socialnet/authors/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A3)
-4. [update author info (/socialnet/authors/[author_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A4)
+4. [update author info (/authors/[author_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A4)
 
 
 ### Authentication
@@ -71,5 +75,3 @@ Header: Value
 200 OK...
 
 JSON
-
-
