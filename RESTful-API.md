@@ -43,11 +43,15 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 
 
 ### Authors
-1. [list of authors (/authors/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A1)
-2. [get author info (/authors/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A2)
-3. [create an author (/authors/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A3)
-4. [update author info (/authors/[author_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A4)
+1. [list of authors (/authors)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A1)
+2. [get author info (/authors/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A2)
+3. [create an author (/authors/create)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A3)
+4. [update author info (/authors/[author_id]/update)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A4)
 
+
+### node
+1. [list of nodes (/nodes)] ((https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-N1)
+2. [create a node (/nodes/create/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-N2)
 
 ### Authentication
 - [Authentication(/auth/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-Auth)
