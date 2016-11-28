@@ -16,19 +16,19 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 # restful API documentation
 
 ### Posts
-1. [list of all posts public to you (/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
-2. [list of an single user's post public to you (/authors/[author_id]/posts/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
-3. [list of an single post (/posts/[post_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P3)
-4. [create a post (/posts/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4)
-5. [Edit a post (/posts/[post_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P5)
-6. [delete a post (/posts/[post_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6)
+1. [list of all posts public to you (/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
+2. [list of an single user's post public to you (/authors/[author_id]/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
+3. [list of an single post (/posts/[post_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P3)
+4. [create a post (/posts/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4) ?
+5. [Edit a post (/posts/[post_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P5) ?
+6. [delete a post (/posts/[post_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6) ?
 
 
 ### Comments
-1. [make a new comment (/posts/[post_id]/comments/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C1)
-2. [delete a comment (/comments/[comment_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2)
-3. [info of a comment (/comments/[commnet_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C3)
-4. [access to the comments in a post (/posts/[post_id]/comments/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C4)
+1. [make a new comment (/posts/[post_id]/comments/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C1) ?
+2. [delete a comment (/comments/[comment_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2) ?
+3. [info of a comment (/comments/[commnet_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C3)
+4. [access to the comments in a post (/posts/[post_id]/comments)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C4)
 
 
 ### Friends
