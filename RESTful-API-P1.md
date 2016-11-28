@@ -1,4 +1,4 @@
-**/posts/**
+**/posts**
 
 - It used to get the content of all the posts that public to the current author.
 - It returned a JSON.
@@ -50,7 +50,7 @@ Method:
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/posts/)
+Example: (http://127.0.0.1:8000/socialnet/posts)
 
 
     GET /socialnet/posts/
