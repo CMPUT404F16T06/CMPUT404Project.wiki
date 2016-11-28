@@ -19,25 +19,25 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 1. [list of all posts public to you (/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
 2. [list of an single user's post public to you (/authors/[author_id]/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
 3. [list of an single post (/posts/[post_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P3)
-4. [create a post (/posts/create/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4) 
-5. [Edit a post (/posts/[post_id]/update/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P5) 
-6. [delete a post (/posts/[post_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6) 
+4. [create a post (/posts/create)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4) 
+5. [Edit a post (/posts/[post_id]/update)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P5) 
+6. [delete a post (/posts/[post_id]/destroy)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6) 
 
 
 ### Comments
 1. [access to the comments in a post and could also create comment (/posts/[post_id]/comments)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C1) 
-2. [delete a comment (/comments/[comment_id]/destroy/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2) 
+2. [delete a comment (/comments/[comment_id]/destroy)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C2) 
 3. [info of a comment (/comments/[commnet_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-C3) 
 
 
 ### Friends
-1. [list of all friend for you with detail info (/authors/[author_id]/network/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F1)
-2. [list of friend requests of yours (/authors/friend_requests/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F2)
-3. [a single friend's all post (/authors/[author_id]/posts/)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F3)
+1. [list of all friend for you with detail info (/authors/[author_id]/network)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F1)
+2. [list of friend requests of yours (/authors/friend_requests)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F2)
+3. [a single friend's all post (/authors/[author_id]/posts)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F3)
 4. [to unfriend (authors/friends/unfriend/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F4)
-5. [send friend request (/friend_request/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F5)
-6. [accept friend request (/authors/friend_request/accept/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F6)
-7. [reject friend request (/authors/friend_request/reject/[author_id]/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F7)
+5. [send friend request (/friend_request)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F5)
+6. [accept friend request (/authors/friend_request/accept/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F6)
+7. [reject friend request (/authors/friend_request/reject/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F7)
 8. [a list of friend of the requested author id (/friends/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F8)
 9. [ask if 2 authors are friends (/friends/[author_id1]/[author_id2])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F9)
 
@@ -55,10 +55,10 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 3. [delete a node (/nodes/destroy/[node_id])] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-N3)
 
 ### Authentication
-- [Authentication(/auth/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-Auth)
+- [Authentication(/auth)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-Auth)
 
 ### Django admin page
-- [django admin page(/admin/)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-admin-page)
+- [django admin page(/admin)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-admin-page)
 
 
 
