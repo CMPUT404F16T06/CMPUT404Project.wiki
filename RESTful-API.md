@@ -17,11 +17,12 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 
 ### Posts
 1. [list of all posts public on the server (/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
-2. [list of an single user's post public to you (/authors/[author_id]/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
+2. [list of an single user's post public to you (/author/[author_id]/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
 3. [list of an single post (/posts/[post_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P3)
 4. [create a post (/posts/create)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4) 
 5. [Edit a post (/posts/[post_id]/update)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P5) 
-6. [delete a post (/posts/[post_id]/destroy)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6) 
+6. [delete a post (/posts/[post_id]/destroy)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P6)
+7. [list of all posts that are visible to the currently authenticated user (/author/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P7)
 
 
 ### Comments
@@ -31,22 +32,22 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 
 
 ### Friends
-1. [list of all friend for you with detail info (/authors/[author_id]/network)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F1)
-2. [list of friend requests of yours (/authors/friend_requests)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F2)
-3. [a single friend's all post (/authors/[author_id]/posts)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F3)
+1. [list of all friend for you with detail info (/author/[author_id]/network)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F1)
+2. [list of friend requests of yours (/author/friend_requests)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F2)
+3. [a single friend's all post (/author/[author_id]/posts)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F3)
 4. [to unfriend (authors/friends/unfriend/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F4)
 5. [send friend request (/friend_request)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F5)
-6. [accept friend request (/authors/friend_request/accept/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F6)
-7. [reject friend request (/authors/friend_request/reject/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F7)
+6. [accept friend request (/author/friend_request/accept/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F6)
+7. [reject friend request (/author/friend_request/reject/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F7)
 8. [a list of friend of the requested author id (/friends/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F8)
 9. [ask if 2 authors are friends (/friends/[author_id1]/[author_id2])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F9)
 
 
 ### Authors
-1. [list of authors (/authors)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A1)
-2. [get author info (/authors/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A2)
-3. [create an author (/authors/create)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A3)
-4. [update author info (/authors/[author_id]/update)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A4)
+1. [list of authors (/author)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A1)
+2. [get author info (/author/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A2)
+3. [create an author (/author/create)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A3)
+4. [update author info (/author/[author_id]/update)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-A4)
 
 
 ### node
