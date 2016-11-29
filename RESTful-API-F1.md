@@ -3,24 +3,25 @@
 - It used to get all the content of friends of the current author.
 - It returned a JSON.
 - JSON file contains:
-   * "friends"
+   + "authors"
 
-   and in each "friend", it contains:
-   * "id"
-   * "first_name"
-   * "last_name"
-   * "avatar"
-   * "host"
-   * "github"
+   and in each "authors", it contains:
+   + "displayName"
+   + "id"
+   + "host"
+   + "url"
+   + "github"
+   + "is_local"
 
 Method: 
 
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/network/)
+Example: 
 
-    GET /socialnet/authors/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/network/
+	GET /author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f/network
+
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -28,14 +29,22 @@ Example: (http://127.0.0.1:8000/socialnet/authors/b84a4212-ad1a-492a-b6d9-dea4a1
 	Vary: Accept
 
 	{
-		"friends": [
+		"authors": [
 		    {
-		        "id": "ae89f5ec-2502-4244-a579-cee6c83a9c17",
-		        "first_name": "Annnny",
-		        "last_name": "P",
-		        "avatar": "",
-		        "host": "http://127.0.0.1:8000/socialnet/authors/ae89f5ec-2502-4244-a579-cee6c83a9c17/",
-		        "github": "zxcn.com"
+		        "displayName": "Gustavo Santiago",
+		        "id": "a9284a45-5605-4a47-a967-ad39c35c72ec",
+		        "host": "http://socialnets404.herokuapp.com/author/a9284a45-5605-4a47-a967-ad39c35c72ec",
+		        "url": "http://socialnets404.herokuapp.com/",
+		        "github": "shtanaka",
+		        "is_local": true
+		    },
+		    {
+		        "displayName": "Jiafeng Wu",
+		        "id": "eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		        "host": "http://socialnets404.herokuapp.com/",
+		        "url": "http://socialnets404.herokuapp.com/author/eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		        "github": "jiafengwu0301",
+		        "is_local": true
 		    }
 		]
 	}
