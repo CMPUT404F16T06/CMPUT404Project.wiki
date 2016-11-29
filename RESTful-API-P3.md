@@ -23,6 +23,21 @@
   + "url"
   + "github"
 
+Optional parameter:
+
+   * ?page={integer}
+
+        The page you want to see now and it's less than or equal to the total number of pages the server has.
+
+        example url: http://127.0.0.1:8000/posts/20d4a6fb-da69-4359-90a6-44497ae533cc?page=1 (shows page 1)
+
+   * ?page={integer}&size={integer} 
+
+        The page you want to see now, and each page shows exactly the number of post you request in the size.
+
+        example url: http://127.0.0.1:8000/posts/20d4a6fb-da69-4359-90a6-44497ae533cc?page=1?&size=5 (shows page 1, and each page has 5 posts)
+
+
 Method: 
 
     GET
