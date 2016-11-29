@@ -1,15 +1,14 @@
- **/socialnet/posts/[post_id]/update/**
+ **/posts/[post_id]/update/**
 
-- It used to let the author edit their own post.
+- It used to let the authenticate author edit their own post.
 - It send a JSON file to the server.
 - JSON file contains:
-  * "id"
-  * "title"
-  * "description"
-  * "content_type"
-  * "content"
-  * "image"
-  * "visibility"
+  + "title"
+  + "description"
+  + "content_type"
+  + "content"
+  + "image"
+  + "visibility"
  
 
 Method: 
@@ -17,9 +16,9 @@ Method:
     PUT
 
 
-Example: (http://127.0.0.1:8000/socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed/update/)
+Example: 
 
-	GET /socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed/update/
+	GET /posts/95875f36-9dc0-4672-b733-6c9bf84c2eba/update
 
 
 	HTTP 405 Method Not Allowed
@@ -31,9 +30,10 @@ Example: (http://127.0.0.1:8000/socialnet/posts/2f2dc665-6ebe-4fec-8501-789b7033
 		"detail": "Method \"GET\" not allowed."
 	}
 
-After the user enter the edited text, it will show:
+After the author enter the edited text, it will show:
 
-       PUT /socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed/update/
+      PUT /posts/95875f36-9dc0-4672-b733-6c9bf84c2eba/update
+
 
 	HTTP 200 OK
 	Allow: PUT, PATCH, OPTIONS
@@ -41,14 +41,15 @@ After the user enter the edited text, it will show:
 	Vary: Accept
 
 	{
-		"id": "2f2dc665-6ebe-4fec-8501-789b703322ed",
-		"title": "throw back wednesday",
-		"description": "having fun",
-		"content_type": "text/plain",
-		"content": "hahahhaha",
+		"id": "95875f36-9dc0-4672-b733-6c9bf84c2eba",
+		"title": "Annnnnny",
+		"description": "xmas",
+		"contentType": "text/plain",
+		"content": "Merrrrrrrrrry Christmas!!!!!!!!",
 		"image": "",
-		"visibility": true
+		"visibility": "FRIEND"
 	}
+
 
 
 
