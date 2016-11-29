@@ -9,10 +9,10 @@ Method:
     POST
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/friend_request/accept/d7eb3e2d-424b-4662-882e-8f412091e69a/)
+Example: 
 
 
-    GET /socialnet/authors/friend_request/accept/d7eb3e2d-424b-4662-882e-8f412091e69a/
+    GET /author/friend_request/accept/d2325f9c-09de-492a-83a9-409047905e40
 
 	HTTP 405 Method Not Allowed
 	Allow: POST, OPTIONS
@@ -25,7 +25,7 @@ Example: (http://127.0.0.1:8000/socialnet/authors/friend_request/accept/d7eb3e2d
 
 if there is no friend request exist, after post, it would return:
 
-    POST /socialnet/authors/friend_request/accept/d7eb3e2d-424b-4662-882e-8f412091e69a/
+    POST /author/friend_request/accept/d2325f9c-09de-492a-83a9-409047905e40
 
 	HTTP 400 Bad Request
 	Allow: POST, OPTIONS
@@ -34,7 +34,7 @@ if there is no friend request exist, after post, it would return:
 
 if they is a friend request, after post, it would return:
 
-    POST /socialnet/authors/friend_request/accept/d7eb3e2d-424b-4662-882e-8f412091e69a/
+    POST /author/friend_request/accept/d2325f9c-09de-492a-83a9-409047905e40
 
 	HTTP 202 Accepted
 	Allow: POST, OPTIONS
