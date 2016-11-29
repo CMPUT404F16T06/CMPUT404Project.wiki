@@ -12,7 +12,7 @@
 
 Method: 
 
-    GET
+    POST
 
 
 Example: 
