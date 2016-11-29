@@ -1,6 +1,6 @@
 **/posts**
 
-- It used to get the content of all the posts that public to the current author.
+- It used to get the content of all the posts that public on our server.
 - It returned a JSON.
 - JSON file contains:
   + "count"
@@ -38,6 +38,7 @@
   + "host"
   + "url"
   + "github"
+
 
 
 
