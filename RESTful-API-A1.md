@@ -1,5 +1,5 @@
  
-**/socialnet/authors/**
+**/author**
 
 - It used to get the list of all the authors on the server.
 - It returned a JSON.
