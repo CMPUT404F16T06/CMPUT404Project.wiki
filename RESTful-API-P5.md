@@ -1,4 +1,4 @@
- **/posts/[post_id]/update/**
+ **/posts/[post_id]/update**
 
 - It used to let the authenticate author edit their own post.
 - It send a JSON file to the server.
