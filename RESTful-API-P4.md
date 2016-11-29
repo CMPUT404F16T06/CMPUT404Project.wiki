@@ -4,12 +4,13 @@
 - It send these data as a JSON file to the server.
 - Server returned a message.
 - JSON file contains:
-  * "title"
-  * "description"
-  * "content_type"
-  * "content"
-  * "Image"
-  * "Visibility"
+  + "id"
+  + "title"
+  + "description"
+  + "content_type"
+  + "content"
+  + "Image"
+  + "Visibility"
  
 
 Method: 
