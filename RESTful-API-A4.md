@@ -17,9 +17,9 @@ Method:
     PUT
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/create/)
+Example:
 
-    GET /socialnet/authors/create/
+    GET /authors/ae89f5ec-2502-4244-a579-cee6c83a9c17/update
 
 	HTTP 405 Method Not Allowed
 	Allow: POST, OPTIONS
@@ -32,7 +32,7 @@ Example: (http://127.0.0.1:8000/socialnet/authors/create/)
 
 if you try to modify the info, but not the user, it would return:
 
-    PUT /socialnet/authors/ae89f5ec-2502-4244-a579-cee6c83a9c17/update/
+    PUT /authors/ae89f5ec-2502-4244-a579-cee6c83a9c17/update
 
 	HTTP 403 Forbidden
 	Allow: PUT, PATCH, OPTIONS
@@ -45,7 +45,7 @@ if you try to modify the info, but not the user, it would return:
 
 if you are the author, it would return:
 
-    PUT /socialnet/authors/ae89f5ec-2502-4244-a579-cee6c83a9c17/update/
+    PUT /authors/ae89f5ec-2502-4244-a579-cee6c83a9c17/update
 
 	HTTP 200 OK
 	Allow: PUT, PATCH, OPTIONS
