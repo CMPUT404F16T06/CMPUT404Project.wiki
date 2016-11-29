@@ -5,7 +5,7 @@
 
 Method: 
 
-    GET
+    POST
 
 
 Example: 
