@@ -1,5 +1,7 @@
 **/friends/[author_id]**
 
+-------------------------------------------------------------------------
+
 - It used to get the list of the friend that the given author id has.
 - It returned a JSON.
 - JSON file contains:
@@ -26,5 +28,9 @@ Example:
 		],
 		"query": "friends"
 	}
+
+-----------------------------------------------------------------------------
+
+- ask a service if anyone in the list is a friend
 
 
