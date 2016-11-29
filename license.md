@@ -1,8 +1,8 @@
 Copyright [2016] [Edson Gustavo Santiago Silva,
-                  Gemma Marcinkoski,
                   Jiafeng Wu,
                   Tianyu Hu,
-                  Xinyi Pan]
+                  Xinyi Pan,
+                  Gemma Marcinkoski]
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
