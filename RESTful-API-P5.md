@@ -47,7 +47,7 @@ After the author enter the edited text, it will show:
 		"contentType": "text/plain",
 		"content": "Merrrrrrrrrry Christmas!!!!!!!!",
 		"image": "",
-		"visibility": "FRIEND"
+		"visibility": "PUBLIC"
 	}
 
 
