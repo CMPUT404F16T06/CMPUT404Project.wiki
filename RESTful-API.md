@@ -16,7 +16,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 # restful API documentation
 
 ### Posts
-1. [list of all posts public to you (/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
+1. [list of all posts public on the server (/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P1)
 2. [list of an single user's post public to you (/authors/[author_id]/posts)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P2)
 3. [list of an single post (/posts/[post_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P3)
 4. [create a post (/posts/create)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-P4) 
