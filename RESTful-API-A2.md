@@ -5,12 +5,25 @@
 - If it's not login, then need author to enter username and password to authenticate.
 - It returned a JSON.
 - JSON file contains:
-   * "id"
-  * "first_name"
-  * "last_name"
-   * "avatar"
-  * "host"
-  * "github"
+  + "id"
+  + "first_name"
+  + "last_name"
+  + "avatar"
+  + "host"
+  + "github"
+  + "authors"
+  + "email"
+  + "displayName"
+  + "url"
+  + "local"
+
+  and in each "author", it has:
+  + "displayName"
+  + "id"
+  + "host"
+  + "url"
+  + "github"
+  + "is_local"
 
 
 Method: 
@@ -18,9 +31,10 @@ Method:
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/)
+Example: 
 
-    GET /socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/
+
+	GET /author/a9284a45-5605-4a47-a967-ad39c35c72ec
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -28,10 +42,24 @@ Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f4120
 	Vary: Accept
 
 	{
-		"id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		"first_name": "",
-		"last_name": "",
+		"id": "a9284a45-5605-4a47-a967-ad39c35c72ec",
+		"first_name": "Gustavo",
+		"last_name": "Santiago",
+		"github": "shtanaka",
+		"host": "http://socialnets404.herokuapp.com/author/a9284a45-5605-4a47-a967-ad39c35c72ec",
 		"avatar": "",
-		"host": "http://127.0.0.1:8000/socialnet/",
-		"github": "admin"
+		"authors": [
+		    {
+		        "displayName": "Administrator",
+		        "id": "c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		        "host": "http://socialnets404.herokuapp.com/",
+		        "url": "http://socialnets404.herokuapp.com/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		        "github": "jiafengwu0301",
+		        "is_local": true
+		    }
+		],
+		"email": "egustavo4@gmail.com",
+		"displayName": "Gustavo Santiago",
+		"url": "http://socialnets404.herokuapp.com/",
+		"local": true
 	}
