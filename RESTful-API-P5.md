@@ -3,6 +3,7 @@
 - It used to let the authenticate author edit their own post.
 - It send a JSON file to the server.
 - JSON file contains:
+  + "id"
   + "title"
   + "description"
   + "content_type"
