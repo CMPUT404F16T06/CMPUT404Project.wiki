@@ -1,4 +1,4 @@
-**/socialnet/authors/[author_id]**
+**/author/[author_id]**
 
 - It used to get the author info with author_id on the server.
 - If already login, then local cookie has data about info, and use cookie to get the info.
