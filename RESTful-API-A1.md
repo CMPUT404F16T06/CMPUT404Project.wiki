@@ -10,24 +10,35 @@
   + "results" 
 
   and in each "results" it contains:
-   * "id"
-  * "first_name"
-  * "last_name"
-   * "avatar"
-  * "host"
-  * "github"
+  + "id"
+  + "first_name"
+  + "last_name"
+  + "github"
+  + "host"
+  + "avatar"
+  + "authors"
+  + "email"
+  + "displayName"
+  + "url"
+  + "local"
 
+   and in each "authors" it contains:
+  + "displayName"
+  + "id"
+  + "host"
+  + "url"
+  + "github"
+  + "is_local"
 
 Method: 
 
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/)
+Example:
 
 
-	GET /socialnet/authors/
-
+	GET /author/
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -40,38 +51,92 @@ Example: (http://127.0.0.1:8000/socialnet/authors/)
 		"previous": null,
 		"results": [
 		    {
-		        "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
+		        "id": "c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
 		        "first_name": "",
 		        "last_name": "",
+		        "github": "jiafengwu0301",
+		        "host": "http://socialnets404.herokuapp.com/",
 		        "avatar": "",
-		        "host": "http://127.0.0.1:8000/socialnet/",
-		        "github": "admin"
+		        "authors": [
+		            {
+		                "displayName": "Gustavo Santiago",
+		                "id": "a9284a45-5605-4a47-a967-ad39c35c72ec",
+		                "host": "http://socialnets404.herokuapp.com/author/a9284a45-5605-4a47-a967-ad39c35c72ec",
+		                "url": "http://socialnets404.herokuapp.com/",
+		                "github": "shtanaka",
+		                "is_local": true
+		            },
+		            {
+		                "displayName": "Jiafeng Wu",
+		                "id": "eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		                "host": "http://socialnets404.herokuapp.com/",
+		                "url": "http://socialnets404.herokuapp.com/author/eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		                "github": "jiafengwu0301",
+		                "is_local": true
+		            }
+		        ],
+		        "email": "administrator@email.com",
+		        "displayName": "Administrator",
+		        "url": "http://socialnets404.herokuapp.com/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		        "local": true
 		    },
 		    {
-		        "id": "b84a4212-ad1a-492a-b6d9-dea4a18ed56d",
-		        "first_name": "Ronald",
-		        "last_name": "Mac Donald",
-		        "avatar": "",
-		        "host": "http://127.0.0.1:8000/socialnet/authors/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/",
-		        "github": "donald"
-		    },
-		    {
-		        "id": "01683fde-7112-49a7-bf8e-2830e980d7ff",
-		        "first_name": "Carls",
-		        "last_name": "Jr",
-		        "avatar": "",
-		        "host": "http://127.0.0.1:8000/socialnet/authors/01683fde-7112-49a7-bf8e-2830e980d7ff/",
-		        "github": "author3"
-		    },
-		    {
-		        "id": "15a1aded-fc03-44eb-b984-2046b4dbd5b7",
+		        "id": "a9284a45-5605-4a47-a967-ad39c35c72ec",
 		        "first_name": "Gustavo",
 		        "last_name": "Santiago",
+		        "github": "shtanaka",
+		        "host": "http://socialnets404.herokuapp.com/author/a9284a45-5605-4a47-a967-ad39c35c72ec",
 		        "avatar": "",
-		        "host": "http://127.0.0.1:8000/socialnet/authors/15a1aded-fc03-44eb-b984-2046b4dbd5b7/",
-		        "github": "shtanaka"
+		        "authors": [
+		            {
+		                "displayName": "Administrator",
+		                "id": "c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		                "host": "http://socialnets404.herokuapp.com/",
+		                "url": "http://socialnets404.herokuapp.com/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		                "github": "jiafengwu0301",
+		                "is_local": true
+		            }
+		        ],
+		        "email": "egustavo4@gmail.com",
+		        "displayName": "Gustavo Santiago",
+		        "url": "http://socialnets404.herokuapp.com/",
+		        "local": true
+		    },
+		    {
+		        "id": "eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		        "first_name": "Jia",
+		        "last_name": "feng",
+		        "github": "jiafengwu0301",
+		        "host": "http://socialnets404.herokuapp.com/",
+		        "avatar": "",
+		        "authors": [
+		            {
+		                "displayName": "Administrator",
+		                "id": "c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		                "host": "http://socialnets404.herokuapp.com/",
+		                "url": "http://socialnets404.herokuapp.com/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		                "github": "jiafengwu0301",
+		                "is_local": true
+		            }
+		        ],
+		        "email": "jiafeng@gmail.com",
+		        "displayName": "Jiafeng Wu",
+		        "url": "http://socialnets404.herokuapp.com/author/eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		        "local": true
+		    },
+		    {
+		        "id": "d2325f9c-09de-492a-83a9-409047905e40",
+		        "first_name": "iam",
+		        "last_name": "user123",
+		        "github": "iamuser123@github.com",
+		        "host": "http://socialnets404.herokuapp.com/",
+		        "avatar": "",
+		        "authors": [],
+		        "email": "iamuser123@hotmail.com",
+		        "displayName": "iamuser",
+		        "url": "http://socialnets404.herokuapp.com/author/d2325f9c-09de-492a-83a9-409047905e40",
+		        "local": true
 		    }
 		]
 	}
-
 
