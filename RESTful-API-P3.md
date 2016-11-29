@@ -1,43 +1,39 @@
- **/socialnet/posts/[post_id]**
+ **/posts/[post_id]**
 
 - It used to get a single posts by post id.
 - It returned a JSON.
 - JSON file contains:
-  + "count"
-  + "next"
-  + "previous"
-  + "results" 
-
-  and in each "results" it contains:
-   * "id"
-   * "published"
-  * "title"
-  * "description"
-  * "content_type"
-  * "content"
-  * "host"
-  * "author"
-  * "comments"
-  * "visibility"
-  * "image"
+  + "id"
+  + "published"
+  + "title"
+  + "description"
+  + "content_type"
+  + "content"
+  + "source"
+  + "origin"
+  + "author"
+  + "comments"
+  + "visibility"
+  + "image"
 
  and in each "author" it contains:
-  * "id"
-  * "first_name"
-  * "last_name"
-  * "avatar"
-  * "host"
-  * "github"
+  + "displayName"
+  + "id"
+  + "host"
+  + "url"
+  + "github"
 
 Method: 
 
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed/)
+Example: 
 
 
-	GET /socialnet/posts/2f2dc665-6ebe-4fec-8501-789b703322ed/
+
+	GET /posts/20d4a6fb-da69-4359-90a6-44497ae533cc
+
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -45,23 +41,22 @@ Example: (http://127.0.0.1:8000/socialnet/posts/2f2dc665-6ebe-4fec-8501-789b7033
 	Vary: Accept
 
 	{
-		"id": "2f2dc665-6ebe-4fec-8501-789b703322ed",
-		"published": "2016-11-21T05:51:12.735196Z",
-		"title": "Public POst",
-		"description": "test",
-		"content_type": "text/plain",
-		"content": "public post",
-		"host": "http://127.0.0.1:8000/socialnet/",
+		"id": "20d4a6fb-da69-4359-90a6-44497ae533cc",
+		"published": "2016-11-27T23:30:44.598751Z",
+		"title": "I love dogs",
+		"description": "Dogs are nice",
+		"contentType": "text/plain",
+		"content": "I like them",
+		"source": "http://socialnets404.herokuapp.com/posts/20d4a6fb-da69-4359-90a6-44497ae533cc/",
+		"origin": "http://socialnets404.herokuapp.com/posts/20d4a6fb-da69-4359-90a6-44497ae533cc/",
 		"author": {
-		    "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		    "first_name": "",
-		    "last_name": "",
-		    "avatar": "",
-		    "host": "http://127.0.0.1:8000/socialnet/",
-		    "github": "admin"
+		    "displayName": "Administrator",
+		    "id": "c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		    "host": "http://socialnets404.herokuapp.com/",
+		    "url": "http://socialnets404.herokuapp.com/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		    "github": "jiafengwu0301"
 		},
 		"comments": [],
-		"visibility": true,
+		"visibility": "PUBLIC",
 		"image": ""
 	}
-
