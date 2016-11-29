@@ -32,7 +32,7 @@ if there is no friend request exist, after post, it would return:
 	Content-Type: application/json
 	Vary: Accept
 
-if they is a friend request, after post, it would return:
+if they is a friend request, after post (accept friend request), it would return:
 
     POST /author/friend_request/accept/d2325f9c-09de-492a-83a9-409047905e40
 
