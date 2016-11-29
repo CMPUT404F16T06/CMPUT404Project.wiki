@@ -1,4 +1,4 @@
-**/socialnet/authors/[author_id]/update/**
+**/author/[author_id]/update**
 
 - It used to update the current author's own info on the server.
 - It returned a JSON.
