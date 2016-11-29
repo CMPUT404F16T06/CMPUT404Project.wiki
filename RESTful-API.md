@@ -32,7 +32,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 2. [list of friend requests of yours (/author/friends/friend_requests)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F2)
 3. [a single friend's all post (/author/[author_id]/posts)] (https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F3)
 4. [to unfriend (/author/friends/unfriend/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F4)
-5. [send local friend request (/author/friend_request/[author_id]](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F5)
+5. [send local friend request (/author/friend_request/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F5)
 6. [accept friend request (/author/friend_request/accept/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F6)
 7. [reject friend request (/author/friend_request/reject/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F7)
 8. [a list of friend of the requested author id (/friends/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F8)
