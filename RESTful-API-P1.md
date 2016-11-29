@@ -5,6 +5,10 @@
 - JSON file contains:
   + "count"
   + "posts"
+  + "next"
+  + "query"
+  + "size"
+  + "previous"
 
   and in each "posts", it has:
   + "id"
@@ -34,9 +38,6 @@
   + "host"
   + "url"
   + "github"
-
-
-  
 
 
 
