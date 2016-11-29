@@ -1,4 +1,4 @@
-**/socialnet/authors/friends/unfriend/[author_id]/**
+**/author/friends/unfriend/[author_id]**
 
 - It used to remove a friend so our status is not friend anymore.
 - It returned a JSON.
