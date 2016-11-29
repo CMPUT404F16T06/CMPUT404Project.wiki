@@ -1,6 +1,6 @@
- **/socialnet/posts/create/**
+ **/posts/create/**
 
-- It used to create a post for the current author. User need to  fill out text in html form.
+- It used to create a post for the current authenticate author. Author need to fill out text in html form.
 - It send these data as a JSON file to the server.
 - Server returned a message.
 - JSON file contains:
@@ -17,11 +17,11 @@ Method:
     POST
 
 
-Example: (http://127.0.0.1:8000/socialnet/posts/create/)
-
+Example: 
 	
 
-    GET /socialnet/posts/create/
+    GET /posts/create
+
 
     HTTP 405 Method Not Allowed
     Allow: POST, OPTIONS
@@ -34,9 +34,11 @@ Example: (http://127.0.0.1:8000/socialnet/posts/create/)
 
 
 
-After the user made the post, it would return:
+After the author made the post, it would return:
 
-    POST /socialnet/posts/create/
+
+	POST /posts/create
+
 
 	HTTP 201 Created
 	Allow: POST, OPTIONS
