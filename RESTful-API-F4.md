@@ -1,20 +1,16 @@
 **/author/friends/unfriend/[author_id]**
 
 - It used to remove a friend so our status is not friend anymore.
-- It returned a JSON.
-- JSON file contains:
-   * "detail"
-
-
+- The server return a message.
 
 Method: 
 
     DELETE
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/friends/unfriend/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/)
+Example: 
 
-    GET /socialnet/authors/friends/unfriend/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/
+    GET /author/friends/unfriend/eb572e7b-7856-468b-bfdf-9b6388f9165c
 
 	HTTP 405 Method Not Allowed
 	Allow: DELETE, OPTIONS
@@ -28,7 +24,7 @@ Example: (http://127.0.0.1:8000/socialnet/authors/friends/unfriend/b84a4212-ad1a
 
 after the author delete, it would return: 
 
-    DELETE /socialnet/authors/friends/unfriend/b84a4212-ad1a-492a-b6d9-dea4a18ed56d/
+    DELETE /author/friends/unfriend/eb572e7b-7856-468b-bfdf-9b6388f9165c
 
 	HTTP 202 Accepted
 	Allow: DELETE, OPTIONS
