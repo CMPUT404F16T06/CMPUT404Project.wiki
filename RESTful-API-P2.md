@@ -37,13 +37,13 @@ Optional parameter:
 
         The page you want to see now and it's less than or equal to the total number of pages the server has.
 
-        example url: http://127.0.0.1:8000/posts/?page=2 (shows page 2)
+        example url: http://127.0.0.1:8000/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f/posts?page=1 (shows page 1)
 
    * ?page={integer}&size={integer} 
 
         The page you want to see now, and each page shows exactly the number of post you request in the size.
 
-        example url: http://127.0.0.1:8000/posts/?page=2&size=5 (shows page 2, and each page has 5 posts)
+        example url: http://127.0.0.1:8000/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f/posts?page=1&size=5 (shows page 1, and each page has 5 posts)
 
 
 Method: 
