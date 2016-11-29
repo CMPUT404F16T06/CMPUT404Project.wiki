@@ -1,4 +1,4 @@
-**/socialnet/authors/[author_id]/posts/**
+**/author/[author_id]/posts**
 
 - It used to get the list of the current author's friend's all post.
 - It returned a JSON.
