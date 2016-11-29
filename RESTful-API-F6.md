@@ -1,4 +1,4 @@
-**/socialnet/authors/friend_request/accept/[author_id]**
+**/author/friend_request/accept/[author_id]**
 
 - It used to accept the friend request with sender's author_id.
 - The server return message.
