@@ -1,4 +1,4 @@
-**/socialnet/authors/friend_request/[author_id]**
+**/author/friend_request/[author_id]**
 
 - It used to get the list of the friend request current author sent with receiver's author_id
 - The sever return some message
