@@ -1,7 +1,7 @@
  
-**/socialnet/authors/[author_id]/posts/**
+**/author/[author_id]/posts**
 
-- It used to get the content of all the posts of a single user that are public to the current author.
+- It used to get the content of all the posts of a single user that are public to the current authenticate author.
 - It returned a JSON.
 - JSON file contains:
   + "count"
@@ -10,24 +10,24 @@
   + "results" 
 
   and in each "results" it contains:
-   * "id"
-   * "published"
-  * "title"
-  * "description"
-  * "content_type"
-  * "content"
-  * "host"
-  * "author"
-  * "comments"
-  * "visibility"
-  * "image"
+  + "id"
+  + "published"
+  + "title"
+  + "description"
+  + "content_type"
+  + "content"
+  + "source"
+  + "origin"
+  + "author"
+  + "comments"
+  + "visibility"
+  + "image"
 
  and in each "author" it contains:
+  * "displayName"
   * "id"
-  * "first_name"
-  * "last_name"
-  * "avatar"
   * "host"
+  * "url"
   * "github"
 
 Method: 
@@ -35,10 +35,13 @@ Method:
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/posts/)
+Example: 
 
 
-	GET /socialnet/authors/d7eb3e2d-424b-4662-882e-8f412091e69a/posts/
+
+	GET /author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f/posts
+
+
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -46,68 +49,48 @@ Example: (http://127.0.0.1:8000/socialnet/authors/d7eb3e2d-424b-4662-882e-8f4120
 	Vary: Accept
 
 	{
-		"count": 3,
+		"count": 2,
 		"next": null,
 		"previous": null,
 		"results": [
 		    {
-		        "id": "05b9d38d-21b6-4cf3-a1c0-8788100ba8a0",
-		        "published": "2016-11-21T05:48:19.322557Z",
-		        "title": "my new post",
-		        "description": "posting",
-		        "content_type": "text/plain",
-		        "content": "test",
-		        "host": "http://127.0.0.1:8000/socialnet/",
+		        "id": "20d4a6fb-da69-4359-90a6-44497ae533cc",
+		        "published": "2016-11-27T23:30:44.598751Z",
+		        "title": "I love dogs",
+		        "description": "Dogs are nice",
+		        "contentType": "text/plain",
+		        "content": "I like them",
+		        "source": "http://socialnets404.herokuapp.com/posts/20d4a6fb-da69-4359-90a6-44497ae533cc/",
+		        "origin": "http://socialnets404.herokuapp.com/posts/20d4a6fb-da69-4359-90a6-44497ae533cc/",
 		        "author": {
-		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		            "first_name": "",
-		            "last_name": "",
-		            "avatar": "",
-		            "host": "http://127.0.0.1:8000/socialnet/",
-		            "github": "admin"
+		            "displayName": "Administrator",
+		            "id": "c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		            "host": "http://socialnets404.herokuapp.com/",
+		            "url": "http://socialnets404.herokuapp.com/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		            "github": "jiafengwu0301"
 		        },
 		        "comments": [],
-		        "visibility": false,
+		        "visibility": "PUBLIC",
 		        "image": ""
 		    },
 		    {
-		        "id": "2f2dc665-6ebe-4fec-8501-789b703322ed",
-		        "published": "2016-11-21T05:51:12.735196Z",
-		        "title": "Public POst",
-		        "description": "test",
-		        "content_type": "text/plain",
-		        "content": "public post",
-		        "host": "http://127.0.0.1:8000/socialnet/",
-		        "author": {
-		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		            "first_name": "",
-		            "last_name": "",
-		            "avatar": "",
-		            "host": "http://127.0.0.1:8000/socialnet/",
-		            "github": "admin"
-		        },
-		        "comments": [],
-		        "visibility": true,
-		        "image": ""
-		    },
-		    {
-		        "id": "13482351-3719-4182-8487-5e85f794c3ef",
-		        "published": "2016-11-21T06:15:04.129777Z",
+		        "id": "44ad3256-4486-42b9-8e07-9d195e802985",
+		        "published": "2016-11-28T00:16:41.358555Z",
 		        "title": "I will travel to Japan",
-		        "description": "dogs post",
-		        "content_type": "text/plain",
+		        "description": "Japan travel",
+		        "contentType": "text/plain",
 		        "content": "It must be a nice place",
-		        "host": "http://127.0.0.1:8000/socialnet/posts/13482351-3719-4182-8487-5e85f794c3ef/",
+		        "source": "http://socialnets404.herokuapp.com/posts/44ad3256-4486-42b9-8e07-9d195e802985",
+		        "origin": "http://socialnets404.herokuapp.com/posts/44ad3256-4486-42b9-8e07-9d195e802985",
 		        "author": {
-		            "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		            "first_name": "",
-		            "last_name": "",
-		            "avatar": "",
-		            "host": "http://127.0.0.1:8000/socialnet/",
-		            "github": "admin"
+		            "displayName": "Administrator",
+		            "id": "c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		            "host": "http://socialnets404.herokuapp.com/",
+		            "url": "http://socialnets404.herokuapp.com/author/c974a1fd-fa8c-4d99-97d6-6006e0ee0a5f",
+		            "github": "jiafengwu0301"
 		        },
 		        "comments": [],
-		        "visibility": true,
+		        "visibility": "FRIENDS",
 		        "image": ""
 		    }
 		]
