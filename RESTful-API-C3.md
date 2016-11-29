@@ -1,29 +1,32 @@
-**/socialnet/comments/[comment_id]/**
+**/comments/[comment_id]**
 
 - It used to show the info of a comments for the given comment_id on the server.
 - It returned a JSON.
 - JSON file contains:
-  * "author"
-  * "comment"
-  * "pubdate"
-  * "id"
-  * "content_type"
+  + "author"
+  + "comment"
+  + "pubdate"
+  + "id"
+  + "contentType"
+  + "post"
 
-  and each author contains:
-  * "id"
-  * "host"
-  * "first_name"
-  * "last_name"
-  * "avatar"
+  and each "author" contains:
+  + "displayName"
+  + "id"
+  + "host"
+  + "url"
+  + "github"
 
 Method: 
 
     GET
 
 
-Example: (http://127.0.0.1:8000/socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/)
+Example: 
 
-    GET /socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/
+
+	GET /comments/837e4ede-231c-48bb-af23-441ecf0154c2
+
 
 	HTTP 200 OK
 	Allow: GET, HEAD, OPTIONS
@@ -32,17 +35,18 @@ Example: (http://127.0.0.1:8000/socialnet/comments/c675748c-1d0a-46cc-95b7-145ad
 
 	{
 		"author": {
-		    "id": "d7eb3e2d-424b-4662-882e-8f412091e69a",
-		    "host": "http://127.0.0.1:8000/socialnet/",
-		    "first_name": "",
-		    "last_name": "",
-		    "avatar": ""
+		    "displayName": "Jiafeng Wu",
+		    "id": "eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		    "host": "http://socialnets404.herokuapp.com/",
+		    "url": "http://socialnets404.herokuapp.com/author/eb572e7b-7856-468b-bfdf-9b6388f9165c",
+		    "github": "jiafengwu0301"
 		},
-		"comment": "GREATTTTT!!",
-		"pubdate": "2016-11-22T09:07:32.918290Z",
-		"id": "c675748c-1d0a-46cc-95b7-145ad17b1f92",
-		"content_type": "text/plain"
+		"comment": "ha ha ha",
+		"pubdate": "2016-11-29T07:32:32.497690Z",
+		"id": "837e4ede-231c-48bb-af23-441ecf0154c2",
+		"contentType": "text/plain",
+		"post": "http://socialnets404.herokuapp.com/posts/e0420969-e020-4bdb-8285-3ea5d0f97878"
 	}
 
 
-
+ 
