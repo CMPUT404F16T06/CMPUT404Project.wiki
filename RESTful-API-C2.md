@@ -1,4 +1,4 @@
-**/socialnet/comments/[comment_id]/destroy/**
+**/comments/[comment_id]/destroy**
 
 - It used to delete a author's own comments for the given comment_id on the server.
 - The server return a message.
@@ -9,9 +9,9 @@ Method:
     DELETE
 
 
-Example: (http://127.0.0.1:8000/socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/destroy/)
+Example: 
 
-    GET /socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/destroy/
+    GET /comments/837e4ede-231c-48bb-af23-441ecf0154c2/destroy
 
 	HTTP 405 Method Not Allowed
 	Allow: DELETE, OPTIONS
@@ -22,9 +22,25 @@ Example: (http://127.0.0.1:8000/socialnet/comments/c675748c-1d0a-46cc-95b7-145ad
 		"detail": "Method \"GET\" not allowed."
 	}
 
-after the comment deleted, it would return:
+if you are not the comment's author, it would return:
 
-    DELETE /socialnet/comments/c675748c-1d0a-46cc-95b7-145ad17b1f92/destroy/
+	DELETE /comments/837e4ede-231c-48bb-af23-441ecf0154c2/destroy
+
+
+	HTTP 403 Forbidden
+	Allow: DELETE, OPTIONS
+	Content-Type: application/json
+	Vary: Accept
+
+	{
+		"detail": "You cant modify a comment that is not yours"
+	}
+
+
+
+if you are the comment's owner, after the comment deleted, it would return:
+
+    DELETE /comments/837e4ede-231c-48bb-af23-441ecf0154c2/destroy
 
 	HTTP 204 No Content
 	Allow: DELETE, OPTIONS
