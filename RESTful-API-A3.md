@@ -1,4 +1,4 @@
-**/socialnet/authors/create/**
+**/author/create**
 
 - It used to create a new author (author sign up) on the server.
 - It returned a JSON.
