@@ -1,4 +1,4 @@
- **/posts/create/**
+ **/posts/create**
 
 - It used to create a post for the current authenticate author. Author need to fill out text in html form.
 - It send these data as a JSON file to the server.
