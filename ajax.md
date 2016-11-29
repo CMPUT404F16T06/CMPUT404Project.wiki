@@ -4,8 +4,8 @@ Our project use AngularJS in the front-end, and AngularJS is a framework of Ajax
 
   for example:  (app.js) this is how AngularJS use $http get json data from server
 
-	run.$inject = ['$rootScope', '$location', '$cookieStore', '$http'];
-	function run($rootScope, $location, $cookieStore, $http) {
+	    run.$inject = ['$rootScope', '$location', '$cookieStore', '$http'];
+	    function run($rootScope, $location, $cookieStore, $http) {
 		// keep user logged in after page refresh
 		$rootScope.globals = $cookieStore.get('globals') || {};
 		if ($rootScope.globals.currentUser) {
