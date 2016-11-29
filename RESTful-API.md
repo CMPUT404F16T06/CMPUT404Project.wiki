@@ -37,7 +37,7 @@ http://www.django-rest-framework.org/topics/documenting-your-api/
 7. [reject friend request (/author/friend_request/reject/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F7)
 8. [a reponse if friends or not (/friends/[author_id])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F8)
 9. [check if 2 authors are friends (/friends/[author_id1]/[author_id2])](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F9)
-10. [send remote friend request to other nodes (/friendrequest)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F10)
+10. [send and receive remote friend request to other nodes (/friendrequest)](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/RESTful-API-F10)
 
 
 ### Authors
