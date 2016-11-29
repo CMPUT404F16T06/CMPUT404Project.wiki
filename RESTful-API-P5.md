@@ -32,7 +32,7 @@ Example:
 
 After the author enter the edited text, it will show:
 
-      PUT /posts/95875f36-9dc0-4672-b733-6c9bf84c2eba/update
+    PUT /posts/95875f36-9dc0-4672-b733-6c9bf84c2eba/update
 
 
 	HTTP 200 OK
