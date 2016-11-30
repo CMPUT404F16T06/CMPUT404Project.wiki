@@ -27,6 +27,10 @@ Welcome to the CMPUT404Project wiki!
 
 - [ajax used in our project](https://github.com/CMPUT404F16T06/CMPUT404Project/wiki/ajax)
 
+# advertisement video & demo
+ 
+- [check out our video on Youtube] (https://youtu.be/_98X8z7-mhQ)
+
 
 
 
