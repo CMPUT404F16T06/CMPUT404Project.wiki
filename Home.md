@@ -29,8 +29,7 @@ Welcome to the CMPUT404Project wiki!
 
 # advertisement video & demo
  
-- [check out our video on Youtube] (https://youtu.be/_98X8z7-mhQ)
-
+- [check out our video on Youtube] (https://youtu.be/QzP9z80754o)
 
 
 
