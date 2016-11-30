@@ -1,9 +1,13 @@
 Our project use AngularJS in the front-end, and AngularJS is a framework of Ajax.
 
-- AngularJS has "$http" control, it send ajax call to the server in order to read data from server. And the server call the database to get the result that we want.
+- [AngularJS ajax $http documentation] (https://docs.angularjs.org/api/ng/service/$http)
 
-  for example:  (app.js) this is how AngularJS use $http get json data from server
+- AngularJS has "$http" control, it send ajax call to the server in order to read data from server. And the server call the database to get the result that we want, this is how AngularJS use $http get json data from server.
 
+
+  for example:  (from app.js) 
+            
+            // $http to get the cookie
 	    run.$inject = ['$rootScope', '$location', '$cookieStore', '$http'];
 	    function run($rootScope, $location, $cookieStore, $http) {
 		// keep user logged in after page refresh
@@ -22,7 +26,7 @@ Our project use AngularJS in the front-end, and AngularJS is a framework of Ajax
 		}
 
 
--- authentication.js
+- authentication.js use "$http" to get the authentication and check the author info is correct or not.
 
 	function authenticationService($http, $cookieStore, $rootScope, $timeout, userService) {
 		var service = {};
@@ -38,7 +42,7 @@ Our project use AngularJS in the front-end, and AngularJS is a framework of Ajax
 	}
 
 
--- userservice.js
+- In userservice.js, each function below used ajax to get all json data.
 
 
 	userService.$inject = ['$http','$rootScope','$location','$cookies'];
